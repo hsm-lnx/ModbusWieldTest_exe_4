@@ -1,0 +1,1275 @@
+mainwindow.cpp 8632 预处理：发送第一个文件的第一个点到机械臂，停留20秒
+mainwindow.cpp 8637 20秒停留结束，开始正式执行批处理流程
+mainwindow.cpp 8709 执行文件:  "d:/Qtfiles/ModbusWieldTest_exe_4/generated_round_weld_path/0.json"
+Robot\robot.cpp 203 收到累积角度值 =  -90 度
+mainwindow.cpp 9011 准备启动卡盘: 当前角度= -90 , 转动角度= 5
+mainwindow.cpp 9014 当前5°区间：起始角度= -90 , 转动角度= 5 , 目标角度= -85
+mytcp\mytcp.cpp 176 writeModbusData typeNum: 16    multiNum: 9
+mainwindow.cpp 9143 当前卡盘角度: -90 , 焊枪角度: 0 , 区域: 2 , 电流: 0 A
+mainwindow.cpp 9210 发送位姿点:  2
+mytcp\mytcp.cpp 185 写入成功:
+mainwindow.cpp 9210 发送位姿点:  3
+Robot\robot.cpp 209 set_arm_install_frame: 成功设置安装姿态，角度 =  -90
+Robot\robot.cpp 244 rm_update_work_frame: 成功更新工作坐标系  计算的工作坐标系位置 - x= 0 , y= -0.385 , z= 0 World3
+mainwindow.cpp 9210 发送位姿点:  4
+mainwindow.cpp 9019 工作坐标系更新完成，角度: -90
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9210 发送位姿点:  2
+mainwindow.cpp 9210 发送位姿点:  3
+mainwindow.cpp 9210 发送位姿点:  4
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9210 发送位姿点:  2
+mainwindow.cpp 9210 发送位姿点:  3
+mainwindow.cpp 9210 发送位姿点:  4
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9210 发送位姿点:  2
+mainwindow.cpp 9210 发送位姿点:  3
+mainwindow.cpp 9210 发送位姿点:  4
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9210 发送位姿点:  2
+mainwindow.cpp 9210 发送位姿点:  3
+mainwindow.cpp 9210 发送位姿点:  4
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9210 发送位姿点:  2
+mainwindow.cpp 9210 发送位姿点:  3
+mainwindow.cpp 9210 发送位姿点:  4
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9210 发送位姿点:  2
+mainwindow.cpp 9210 发送位姿点:  3
+mainwindow.cpp 9210 发送位姿点:  4
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9210 发送位姿点:  2
+mainwindow.cpp 9210 发送位姿点:  3
+mainwindow.cpp 9210 发送位姿点:  4
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9210 发送位姿点:  2
+mainwindow.cpp 9210 发送位姿点:  3
+mainwindow.cpp 9210 发送位姿点:  4
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9210 发送位姿点:  2
+mainwindow.cpp 9210 发送位姿点:  3
+mainwindow.cpp 9210 发送位姿点:  4
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9210 发送位姿点:  2
+Robot\robot.cpp 203 收到累积角度值 =  -85 度
+mainwindow.cpp 9210 发送位姿点:  3
+mainwindow.cpp 9210 发送位姿点:  4
+Robot\robot.cpp 209 set_arm_install_frame: 成功设置安装姿态，角度 =  -85
+Robot\robot.cpp 244 rm_update_work_frame: 成功更新工作坐标系  计算的工作坐标系位置 - x= 0 , y= -0.383535 , z= -0.033555 World3
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9019 工作坐标系更新完成，角度: -85
+mainwindow.cpp 9026 Arm set to stop successfully.
+mainwindow.cpp 8709 执行文件:  "d:/Qtfiles/ModbusWieldTest_exe_4/generated_round_weld_path/1.json"
+Robot\robot.cpp 203 收到累积角度值 =  -85 度
+mainwindow.cpp 9011 准备启动卡盘: 当前角度= -85 , 转动角度= 5
+mainwindow.cpp 9014 当前5°区间：起始角度= -85 , 转动角度= 5 , 目标角度= -80
+mytcp\mytcp.cpp 176 writeModbusData typeNum: 16    multiNum: 9
+mainwindow.cpp 9143 当前卡盘角度: -85 , 焊枪角度: 5 , 区域: 2 , 电流: 0 A
+mainwindow.cpp 9210 发送位姿点:  2
+mytcp\mytcp.cpp 185 写入成功:
+mainwindow.cpp 9210 发送位姿点:  3
+Robot\robot.cpp 209 set_arm_install_frame: 成功设置安装姿态，角度 =  -85
+Robot\robot.cpp 244 rm_update_work_frame: 成功更新工作坐标系  计算的工作坐标系位置 - x= 0 , y= -0.383535 , z= -0.033555 World3
+mainwindow.cpp 9210 发送位姿点:  4
+mainwindow.cpp 9019 工作坐标系更新完成，角度: -85
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9210 发送位姿点:  2
+mainwindow.cpp 9210 发送位姿点:  3
+mainwindow.cpp 9210 发送位姿点:  4
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9210 发送位姿点:  2
+mainwindow.cpp 9210 发送位姿点:  3
+mainwindow.cpp 9210 发送位姿点:  4
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9210 发送位姿点:  2
+mainwindow.cpp 9210 发送位姿点:  3
+mainwindow.cpp 9210 发送位姿点:  4
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9210 发送位姿点:  2
+mainwindow.cpp 9210 发送位姿点:  3
+mainwindow.cpp 9210 发送位姿点:  4
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9210 发送位姿点:  2
+mainwindow.cpp 9210 发送位姿点:  3
+mainwindow.cpp 9210 发送位姿点:  4
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9210 发送位姿点:  2
+mainwindow.cpp 9210 发送位姿点:  3
+mainwindow.cpp 9210 发送位姿点:  4
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9210 发送位姿点:  2
+mainwindow.cpp 9210 发送位姿点:  3
+mainwindow.cpp 9210 发送位姿点:  4
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9210 发送位姿点:  2
+mainwindow.cpp 9210 发送位姿点:  3
+mainwindow.cpp 9210 发送位姿点:  4
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9210 发送位姿点:  2
+mainwindow.cpp 9210 发送位姿点:  3
+mainwindow.cpp 9210 发送位姿点:  4
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9210 发送位姿点:  2
+Robot\robot.cpp 203 收到累积角度值 =  -80 度
+mainwindow.cpp 9210 发送位姿点:  3
+Robot\robot.cpp 209 set_arm_install_frame: 成功设置安装姿态，角度 =  -80
+mainwindow.cpp 9210 发送位姿点:  4
+Robot\robot.cpp 244 rm_update_work_frame: 成功更新工作坐标系  计算的工作坐标系位置 - x= 0 , y= -0.379151 , z= -0.0668546 World3
+mainwindow.cpp 9019 工作坐标系更新完成，角度: -80
+mainwindow.cpp 9026 Arm set to stop successfully.
+mainwindow.cpp 9178 当前文件所有位姿数据已发送完毕，定时器已触发，停止执行
+mainwindow.cpp 8709 执行文件:  "d:/Qtfiles/ModbusWieldTest_exe_4/generated_round_weld_path/2.json"
+Robot\robot.cpp 203 收到累积角度值 =  -80 度
+mainwindow.cpp 9011 准备启动卡盘: 当前角度= -80 , 转动角度= 5
+mainwindow.cpp 9014 当前5°区间：起始角度= -80 , 转动角度= 5 , 目标角度= -75
+mytcp\mytcp.cpp 176 writeModbusData typeNum: 16    multiNum: 9
+mainwindow.cpp 9143 当前卡盘角度: -80 , 焊枪角度: 10 , 区域: 2 , 电流: 0 A
+mainwindow.cpp 9210 发送位姿点:  2
+mytcp\mytcp.cpp 185 写入成功:
+mainwindow.cpp 9210 发送位姿点:  3
+Robot\robot.cpp 209 set_arm_install_frame: 成功设置安装姿态，角度 =  -80
+Robot\robot.cpp 244 rm_update_work_frame: 成功更新工作坐标系  计算的工作坐标系位置 - x= 0 , y= -0.379151 , z= -0.0668546 World3
+mainwindow.cpp 9019 工作坐标系更新完成，角度: -80
+mainwindow.cpp 9210 发送位姿点:  4
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9210 发送位姿点:  2
+mainwindow.cpp 9210 发送位姿点:  3
+mainwindow.cpp 9210 发送位姿点:  4
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9210 发送位姿点:  2
+mainwindow.cpp 9210 发送位姿点:  3
+mainwindow.cpp 9210 发送位姿点:  4
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9210 发送位姿点:  2
+mainwindow.cpp 9210 发送位姿点:  3
+mainwindow.cpp 9210 发送位姿点:  4
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9210 发送位姿点:  2
+mainwindow.cpp 9210 发送位姿点:  3
+mainwindow.cpp 9210 发送位姿点:  4
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9210 发送位姿点:  2
+mainwindow.cpp 9210 发送位姿点:  3
+mainwindow.cpp 9210 发送位姿点:  4
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9210 发送位姿点:  2
+mainwindow.cpp 9210 发送位姿点:  3
+mainwindow.cpp 9210 发送位姿点:  4
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9210 发送位姿点:  2
+mainwindow.cpp 9210 发送位姿点:  3
+mainwindow.cpp 9210 发送位姿点:  4
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9210 发送位姿点:  2
+mainwindow.cpp 9210 发送位姿点:  3
+mainwindow.cpp 9210 发送位姿点:  4
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9210 发送位姿点:  2
+mainwindow.cpp 9210 发送位姿点:  3
+mainwindow.cpp 9210 发送位姿点:  4
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9210 发送位姿点:  2
+Robot\robot.cpp 203 收到累积角度值 =  -75 度
+mainwindow.cpp 9210 发送位姿点:  3
+Robot\robot.cpp 209 set_arm_install_frame: 成功设置安装姿态，角度 =  -75
+mainwindow.cpp 9210 发送位姿点:  4
+Robot\robot.cpp 244 rm_update_work_frame: 成功更新工作坐标系  计算的工作坐标系位置 - x= 0 , y= -0.371881 , z= -0.0996453 World3
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9019 工作坐标系更新完成，角度: -75
+mainwindow.cpp 9026 Arm set to stop successfully.
+mainwindow.cpp 8709 执行文件:  "d:/Qtfiles/ModbusWieldTest_exe_4/generated_round_weld_path/3.json"
+Robot\robot.cpp 203 收到累积角度值 =  -75 度
+mainwindow.cpp 9011 准备启动卡盘: 当前角度= -75 , 转动角度= 5
+mainwindow.cpp 9014 当前5°区间：起始角度= -75 , 转动角度= 5 , 目标角度= -70
+mytcp\mytcp.cpp 176 writeModbusData typeNum: 16    multiNum: 9
+mainwindow.cpp 9143 当前卡盘角度: -75 , 焊枪角度: 15 , 区域: 2 , 电流: 0 A
+mainwindow.cpp 9210 发送位姿点:  2
+mytcp\mytcp.cpp 185 写入成功:
+mainwindow.cpp 9210 发送位姿点:  3
+Robot\robot.cpp 209 set_arm_install_frame: 成功设置安装姿态，角度 =  -75
+Robot\robot.cpp 244 rm_update_work_frame: 成功更新工作坐标系  计算的工作坐标系位置 - x= 0 , y= -0.371881 , z= -0.0996453 World3
+mainwindow.cpp 9210 发送位姿点:  4
+mainwindow.cpp 9019 工作坐标系更新完成，角度: -75
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9210 发送位姿点:  2
+mainwindow.cpp 9210 发送位姿点:  3
+mainwindow.cpp 9210 发送位姿点:  4
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9210 发送位姿点:  2
+mainwindow.cpp 9210 发送位姿点:  3
+mainwindow.cpp 9210 发送位姿点:  4
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9210 发送位姿点:  2
+mainwindow.cpp 9210 发送位姿点:  3
+mainwindow.cpp 9210 发送位姿点:  4
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9210 发送位姿点:  2
+mainwindow.cpp 9210 发送位姿点:  3
+mainwindow.cpp 9210 发送位姿点:  4
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9210 发送位姿点:  2
+mainwindow.cpp 9210 发送位姿点:  3
+mainwindow.cpp 9210 发送位姿点:  4
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9210 发送位姿点:  2
+mainwindow.cpp 9210 发送位姿点:  3
+mainwindow.cpp 9210 发送位姿点:  4
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9210 发送位姿点:  2
+mainwindow.cpp 9210 发送位姿点:  3
+mainwindow.cpp 9210 发送位姿点:  4
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9210 发送位姿点:  2
+mainwindow.cpp 9210 发送位姿点:  3
+mainwindow.cpp 9210 发送位姿点:  4
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9210 发送位姿点:  2
+mainwindow.cpp 9210 发送位姿点:  3
+mainwindow.cpp 9210 发送位姿点:  4
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9210 发送位姿点:  2
+mainwindow.cpp 9210 发送位姿点:  3
+Robot\robot.cpp 203 收到累积角度值 =  -70 度
+mainwindow.cpp 9210 发送位姿点:  4
+Robot\robot.cpp 209 set_arm_install_frame: 成功设置安装姿态，角度 =  -70
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+Robot\robot.cpp 244 rm_update_work_frame: 成功更新工作坐标系  计算的工作坐标系位置 - x= 0 , y= -0.361782 , z= -0.131678 World3
+mainwindow.cpp 9019 工作坐标系更新完成，角度: -70
+mainwindow.cpp 9026 Arm set to stop successfully.
+mainwindow.cpp 8709 执行文件:  "d:/Qtfiles/ModbusWieldTest_exe_4/generated_round_weld_path/4.json"
+Robot\robot.cpp 203 收到累积角度值 =  -70 度
+mainwindow.cpp 9011 准备启动卡盘: 当前角度= -70 , 转动角度= 5
+mainwindow.cpp 9014 当前5°区间：起始角度= -70 , 转动角度= 5 , 目标角度= -65
+mytcp\mytcp.cpp 176 writeModbusData typeNum: 16    multiNum: 9
+mainwindow.cpp 9143 当前卡盘角度: -70 , 焊枪角度: 20 , 区域: 2 , 电流: 0 A
+mainwindow.cpp 9210 发送位姿点:  2
+mytcp\mytcp.cpp 185 写入成功:
+mainwindow.cpp 9210 发送位姿点:  3
+Robot\robot.cpp 209 set_arm_install_frame: 成功设置安装姿态，角度 =  -70
+Robot\robot.cpp 244 rm_update_work_frame: 成功更新工作坐标系  计算的工作坐标系位置 - x= 0 , y= -0.361782 , z= -0.131678 World3
+mainwindow.cpp 9210 发送位姿点:  4
+mainwindow.cpp 9019 工作坐标系更新完成，角度: -70
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9210 发送位姿点:  2
+mainwindow.cpp 9210 发送位姿点:  3
+mainwindow.cpp 9210 发送位姿点:  4
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9210 发送位姿点:  2
+mainwindow.cpp 9210 发送位姿点:  3
+mainwindow.cpp 9210 发送位姿点:  4
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9210 发送位姿点:  2
+mainwindow.cpp 9210 发送位姿点:  3
+mainwindow.cpp 9210 发送位姿点:  4
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9210 发送位姿点:  2
+mainwindow.cpp 9210 发送位姿点:  3
+mainwindow.cpp 9210 发送位姿点:  4
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9210 发送位姿点:  2
+mainwindow.cpp 9210 发送位姿点:  3
+mainwindow.cpp 9210 发送位姿点:  4
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9210 发送位姿点:  2
+mainwindow.cpp 9210 发送位姿点:  3
+mainwindow.cpp 9210 发送位姿点:  4
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9210 发送位姿点:  2
+mainwindow.cpp 9210 发送位姿点:  3
+mainwindow.cpp 9210 发送位姿点:  4
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9210 发送位姿点:  2
+mainwindow.cpp 9210 发送位姿点:  3
+mainwindow.cpp 9210 发送位姿点:  4
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9210 发送位姿点:  2
+mainwindow.cpp 9210 发送位姿点:  3
+mainwindow.cpp 9210 发送位姿点:  4
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9210 发送位姿点:  2
+Robot\robot.cpp 203 收到累积角度值 =  -65 度
+mainwindow.cpp 9210 发送位姿点:  3
+mainwindow.cpp 9210 发送位姿点:  4
+Robot\robot.cpp 209 set_arm_install_frame: 成功设置安装姿态，角度 =  -65
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+Robot\robot.cpp 244 rm_update_work_frame: 成功更新工作坐标系  计算的工作坐标系位置 - x= 0 , y= -0.348928 , z= -0.162708 World3
+mainwindow.cpp 9019 工作坐标系更新完成，角度: -65
+mainwindow.cpp 9026 Arm set to stop successfully.
+mainwindow.cpp 8709 执行文件:  "d:/Qtfiles/ModbusWieldTest_exe_4/generated_round_weld_path/5.json"
+Robot\robot.cpp 203 收到累积角度值 =  -65 度
+mainwindow.cpp 9011 准备启动卡盘: 当前角度= -65 , 转动角度= 5
+mainwindow.cpp 9014 当前5°区间：起始角度= -65 , 转动角度= 5 , 目标角度= -60
+mytcp\mytcp.cpp 176 writeModbusData typeNum: 16    multiNum: 9
+mainwindow.cpp 9143 当前卡盘角度: -65 , 焊枪角度: 25 , 区域: 2 , 电流: 0 A
+mainwindow.cpp 9210 发送位姿点:  2
+mytcp\mytcp.cpp 185 写入成功:
+mainwindow.cpp 9210 发送位姿点:  3
+Robot\robot.cpp 209 set_arm_install_frame: 成功设置安装姿态，角度 =  -65
+Robot\robot.cpp 244 rm_update_work_frame: 成功更新工作坐标系  计算的工作坐标系位置 - x= 0 , y= -0.348928 , z= -0.162708 World3
+mainwindow.cpp 9210 发送位姿点:  4
+mainwindow.cpp 9019 工作坐标系更新完成，角度: -65
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9210 发送位姿点:  2
+mainwindow.cpp 9210 发送位姿点:  3
+mainwindow.cpp 9210 发送位姿点:  4
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9210 发送位姿点:  2
+mainwindow.cpp 9210 发送位姿点:  3
+mainwindow.cpp 9210 发送位姿点:  4
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9210 发送位姿点:  2
+mainwindow.cpp 9210 发送位姿点:  3
+mainwindow.cpp 9210 发送位姿点:  4
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9210 发送位姿点:  2
+mainwindow.cpp 9210 发送位姿点:  3
+mainwindow.cpp 9210 发送位姿点:  4
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9210 发送位姿点:  2
+mainwindow.cpp 9210 发送位姿点:  3
+mainwindow.cpp 9210 发送位姿点:  4
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9210 发送位姿点:  2
+mainwindow.cpp 9210 发送位姿点:  3
+mainwindow.cpp 9210 发送位姿点:  4
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9210 发送位姿点:  2
+mainwindow.cpp 9210 发送位姿点:  3
+mainwindow.cpp 9210 发送位姿点:  4
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9210 发送位姿点:  2
+mainwindow.cpp 9210 发送位姿点:  3
+mainwindow.cpp 9210 发送位姿点:  4
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9210 发送位姿点:  2
+mainwindow.cpp 9210 发送位姿点:  3
+mainwindow.cpp 9210 发送位姿点:  4
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9210 发送位姿点:  2
+Robot\robot.cpp 203 收到累积角度值 =  -60 度
+mainwindow.cpp 9210 发送位姿点:  3
+mainwindow.cpp 9210 发送位姿点:  4
+Robot\robot.cpp 209 set_arm_install_frame: 成功设置安装姿态，角度 =  -60
+Robot\robot.cpp 244 rm_update_work_frame: 成功更新工作坐标系  计算的工作坐标系位置 - x= 0 , y= -0.33342 , z= -0.1925 World3
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9019 工作坐标系更新完成，角度: -60
+mainwindow.cpp 9026 Arm set to stop successfully.
+mainwindow.cpp 8709 执行文件:  "d:/Qtfiles/ModbusWieldTest_exe_4/generated_round_weld_path/6.json"
+Robot\robot.cpp 203 收到累积角度值 =  -60 度
+mainwindow.cpp 9011 准备启动卡盘: 当前角度= -60 , 转动角度= 5
+mainwindow.cpp 9014 当前5°区间：起始角度= -60 , 转动角度= 5 , 目标角度= -55
+mytcp\mytcp.cpp 176 writeModbusData typeNum: 16    multiNum: 9
+mainwindow.cpp 9143 当前卡盘角度: -60 , 焊枪角度: 30 , 区域: 2 , 电流: 0 A
+mainwindow.cpp 9210 发送位姿点:  2
+mytcp\mytcp.cpp 185 写入成功:
+mainwindow.cpp 9210 发送位姿点:  3
+Robot\robot.cpp 209 set_arm_install_frame: 成功设置安装姿态，角度 =  -60
+Robot\robot.cpp 244 rm_update_work_frame: 成功更新工作坐标系  计算的工作坐标系位置 - x= 0 , y= -0.33342 , z= -0.1925 World3
+mainwindow.cpp 9019 工作坐标系更新完成，角度: -60
+mainwindow.cpp 9210 发送位姿点:  4
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9210 发送位姿点:  2
+mainwindow.cpp 9210 发送位姿点:  3
+mainwindow.cpp 9210 发送位姿点:  4
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9210 发送位姿点:  2
+mainwindow.cpp 9210 发送位姿点:  3
+mainwindow.cpp 9210 发送位姿点:  4
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9210 发送位姿点:  2
+mainwindow.cpp 9210 发送位姿点:  3
+mainwindow.cpp 9210 发送位姿点:  4
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9210 发送位姿点:  2
+mainwindow.cpp 9210 发送位姿点:  3
+mainwindow.cpp 9210 发送位姿点:  4
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9210 发送位姿点:  2
+mainwindow.cpp 9210 发送位姿点:  3
+mainwindow.cpp 9210 发送位姿点:  4
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9210 发送位姿点:  2
+mainwindow.cpp 9210 发送位姿点:  3
+mainwindow.cpp 9210 发送位姿点:  4
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9210 发送位姿点:  2
+mainwindow.cpp 9210 发送位姿点:  3
+mainwindow.cpp 9210 发送位姿点:  4
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9210 发送位姿点:  2
+mainwindow.cpp 9210 发送位姿点:  3
+mainwindow.cpp 9210 发送位姿点:  4
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9210 发送位姿点:  2
+mainwindow.cpp 9210 发送位姿点:  3
+mainwindow.cpp 9210 发送位姿点:  4
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9210 发送位姿点:  2
+Robot\robot.cpp 203 收到累积角度值 =  -55 度
+mainwindow.cpp 9210 发送位姿点:  3
+mainwindow.cpp 9210 发送位姿点:  4
+Robot\robot.cpp 209 set_arm_install_frame: 成功设置安装姿态，角度 =  -55
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+Robot\robot.cpp 244 rm_update_work_frame: 成功更新工作坐标系  计算的工作坐标系位置 - x= 0 , y= -0.315374 , z= -0.220827 World3
+mainwindow.cpp 9210 发送位姿点:  2
+mainwindow.cpp 9019 工作坐标系更新完成，角度: -55
+mainwindow.cpp 9026 Arm set to stop successfully.
+mainwindow.cpp 8709 执行文件:  "d:/Qtfiles/ModbusWieldTest_exe_4/generated_round_weld_path/7.json"
+Robot\robot.cpp 203 收到累积角度值 =  -55 度
+mainwindow.cpp 9011 准备启动卡盘: 当前角度= -55 , 转动角度= 5
+mainwindow.cpp 9014 当前5°区间：起始角度= -55 , 转动角度= 5 , 目标角度= -50
+mytcp\mytcp.cpp 176 writeModbusData typeNum: 16    multiNum: 9
+mainwindow.cpp 9143 当前卡盘角度: -55 , 焊枪角度: 35 , 区域: 2 , 电流: 0 A
+mainwindow.cpp 9210 发送位姿点:  2
+mytcp\mytcp.cpp 185 写入成功:
+Robot\robot.cpp 209 set_arm_install_frame: 成功设置安装姿态，角度 =  -55
+mainwindow.cpp 9210 发送位姿点:  3
+Robot\robot.cpp 244 rm_update_work_frame: 成功更新工作坐标系  计算的工作坐标系位置 - x= 0 , y= -0.315374 , z= -0.220827 World3
+mainwindow.cpp 9019 工作坐标系更新完成，角度: -55
+mainwindow.cpp 9210 发送位姿点:  4
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9210 发送位姿点:  2
+mainwindow.cpp 9210 发送位姿点:  3
+mainwindow.cpp 9210 发送位姿点:  4
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9210 发送位姿点:  2
+mainwindow.cpp 9210 发送位姿点:  3
+mainwindow.cpp 9210 发送位姿点:  4
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9210 发送位姿点:  2
+mainwindow.cpp 9210 发送位姿点:  3
+mainwindow.cpp 9210 发送位姿点:  4
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9210 发送位姿点:  2
+mainwindow.cpp 9210 发送位姿点:  3
+mainwindow.cpp 9210 发送位姿点:  4
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9210 发送位姿点:  2
+mainwindow.cpp 9210 发送位姿点:  3
+mainwindow.cpp 9210 发送位姿点:  4
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9210 发送位姿点:  2
+mainwindow.cpp 9210 发送位姿点:  3
+mainwindow.cpp 9210 发送位姿点:  4
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9210 发送位姿点:  2
+mainwindow.cpp 9210 发送位姿点:  3
+mainwindow.cpp 9210 发送位姿点:  4
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9210 发送位姿点:  2
+mainwindow.cpp 9210 发送位姿点:  3
+mainwindow.cpp 9210 发送位姿点:  4
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9210 发送位姿点:  2
+mainwindow.cpp 9210 发送位姿点:  3
+mainwindow.cpp 9210 发送位姿点:  4
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9210 发送位姿点:  2
+mainwindow.cpp 9210 发送位姿点:  3
+Robot\robot.cpp 203 收到累积角度值 =  -50 度
+mainwindow.cpp 9210 发送位姿点:  4
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+Robot\robot.cpp 209 set_arm_install_frame: 成功设置安装姿态，角度 =  -50
+mainwindow.cpp 9210 发送位姿点:  2
+Robot\robot.cpp 244 rm_update_work_frame: 成功更新工作坐标系  计算的工作坐标系位置 - x= 0 , y= -0.294927 , z= -0.247473 World3
+mainwindow.cpp 9210 发送位姿点:  3
+mainwindow.cpp 9019 工作坐标系更新完成，角度: -50
+mainwindow.cpp 9026 Arm set to stop successfully.
+mainwindow.cpp 8709 执行文件:  "d:/Qtfiles/ModbusWieldTest_exe_4/generated_round_weld_path/8.json"
+Robot\robot.cpp 203 收到累积角度值 =  -50 度
+mainwindow.cpp 9011 准备启动卡盘: 当前角度= -50 , 转动角度= 5
+mainwindow.cpp 9014 当前5°区间：起始角度= -50 , 转动角度= 5 , 目标角度= -45
+mytcp\mytcp.cpp 176 writeModbusData typeNum: 16    multiNum: 9
+mainwindow.cpp 9143 当前卡盘角度: -50 , 焊枪角度: 40 , 区域: 2 , 电流: 0 A
+mainwindow.cpp 9210 发送位姿点:  2
+mytcp\mytcp.cpp 185 写入成功:
+mainwindow.cpp 9210 发送位姿点:  3
+Robot\robot.cpp 209 set_arm_install_frame: 成功设置安装姿态，角度 =  -50
+mainwindow.cpp 9210 发送位姿点:  4
+Robot\robot.cpp 244 rm_update_work_frame: 成功更新工作坐标系  计算的工作坐标系位置 - x= 0 , y= -0.294927 , z= -0.247473 World3
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9019 工作坐标系更新完成，角度: -50
+mainwindow.cpp 9210 发送位姿点:  2
+mainwindow.cpp 9210 发送位姿点:  3
+mainwindow.cpp 9210 发送位姿点:  4
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9210 发送位姿点:  2
+mainwindow.cpp 9210 发送位姿点:  3
+mainwindow.cpp 9210 发送位姿点:  4
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9210 发送位姿点:  2
+mainwindow.cpp 9210 发送位姿点:  3
+mainwindow.cpp 9210 发送位姿点:  4
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9210 发送位姿点:  2
+mainwindow.cpp 9210 发送位姿点:  3
+mainwindow.cpp 9210 发送位姿点:  4
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9210 发送位姿点:  2
+mainwindow.cpp 9210 发送位姿点:  3
+mainwindow.cpp 9210 发送位姿点:  4
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9210 发送位姿点:  2
+mainwindow.cpp 9210 发送位姿点:  3
+mainwindow.cpp 9210 发送位姿点:  4
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9210 发送位姿点:  2
+mainwindow.cpp 9210 发送位姿点:  3
+mainwindow.cpp 9210 发送位姿点:  4
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9210 发送位姿点:  2
+mainwindow.cpp 9210 发送位姿点:  3
+mainwindow.cpp 9210 发送位姿点:  4
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9210 发送位姿点:  2
+mainwindow.cpp 9210 发送位姿点:  3
+mainwindow.cpp 9210 发送位姿点:  4
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9210 发送位姿点:  2
+mainwindow.cpp 9210 发送位姿点:  3
+Robot\robot.cpp 203 收到累积角度值 =  -45 度
+mainwindow.cpp 9210 发送位姿点:  4
+Robot\robot.cpp 209 set_arm_install_frame: 成功设置安装姿态，角度 =  -45
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+Robot\robot.cpp 244 rm_update_work_frame: 成功更新工作坐标系  计算的工作坐标系位置 - x= 0 , y= -0.272236 , z= -0.272236 World3
+mainwindow.cpp 9019 工作坐标系更新完成，角度: -45
+mainwindow.cpp 9026 Arm set to stop successfully.
+mainwindow.cpp 8709 执行文件:  "d:/Qtfiles/ModbusWieldTest_exe_4/generated_round_weld_path/9.json"
+Robot\robot.cpp 203 收到累积角度值 =  -45 度
+mainwindow.cpp 9011 准备启动卡盘: 当前角度= -45 , 转动角度= 5
+mainwindow.cpp 9014 当前5°区间：起始角度= -45 , 转动角度= 5 , 目标角度= -40
+mytcp\mytcp.cpp 176 writeModbusData typeNum: 16    multiNum: 9
+mainwindow.cpp 9143 当前卡盘角度: -45 , 焊枪角度: 45 , 区域: 1 , 电流: 0 A
+mainwindow.cpp 9210 发送位姿点:  2
+mytcp\mytcp.cpp 185 写入成功:
+mainwindow.cpp 9210 发送位姿点:  3
+Robot\robot.cpp 209 set_arm_install_frame: 成功设置安装姿态，角度 =  -45
+Robot\robot.cpp 244 rm_update_work_frame: 成功更新工作坐标系  计算的工作坐标系位置 - x= 0 , y= -0.272236 , z= -0.272236 World3
+mainwindow.cpp 9210 发送位姿点:  4
+mainwindow.cpp 9019 工作坐标系更新完成，角度: -45
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9210 发送位姿点:  2
+mainwindow.cpp 9210 发送位姿点:  3
+mainwindow.cpp 9210 发送位姿点:  4
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9210 发送位姿点:  2
+mainwindow.cpp 9210 发送位姿点:  3
+mainwindow.cpp 9210 发送位姿点:  4
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9210 发送位姿点:  2
+mainwindow.cpp 9210 发送位姿点:  3
+mainwindow.cpp 9210 发送位姿点:  4
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9210 发送位姿点:  2
+mainwindow.cpp 9210 发送位姿点:  3
+mainwindow.cpp 9210 发送位姿点:  4
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9210 发送位姿点:  2
+mainwindow.cpp 9210 发送位姿点:  3
+mainwindow.cpp 9210 发送位姿点:  4
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9210 发送位姿点:  2
+mainwindow.cpp 9210 发送位姿点:  3
+mainwindow.cpp 9210 发送位姿点:  4
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9210 发送位姿点:  2
+mainwindow.cpp 9210 发送位姿点:  3
+mainwindow.cpp 9210 发送位姿点:  4
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9210 发送位姿点:  2
+mainwindow.cpp 9210 发送位姿点:  3
+mainwindow.cpp 9210 发送位姿点:  4
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9210 发送位姿点:  2
+mainwindow.cpp 9210 发送位姿点:  3
+mainwindow.cpp 9210 发送位姿点:  4
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9210 发送位姿点:  2
+Robot\robot.cpp 203 收到累积角度值 =  -40 度
+mainwindow.cpp 9210 发送位姿点:  3
+mainwindow.cpp 9210 发送位姿点:  4
+Robot\robot.cpp 209 set_arm_install_frame: 成功设置安装姿态，角度 =  -40
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+Robot\robot.cpp 244 rm_update_work_frame: 成功更新工作坐标系  计算的工作坐标系位置 - x= 0 , y= -0.247473 , z= -0.294927 World3
+mainwindow.cpp 9019 工作坐标系更新完成，角度: -40
+mainwindow.cpp 9026 Arm set to stop successfully.
+mainwindow.cpp 8709 执行文件:  "d:/Qtfiles/ModbusWieldTest_exe_4/generated_round_weld_path/10.json"
+Robot\robot.cpp 203 收到累积角度值 =  -40 度
+mainwindow.cpp 9011 准备启动卡盘: 当前角度= -40 , 转动角度= 5
+mainwindow.cpp 9014 当前5°区间：起始角度= -40 , 转动角度= 5 , 目标角度= -35
+mytcp\mytcp.cpp 176 writeModbusData typeNum: 16    multiNum: 9
+mainwindow.cpp 9143 当前卡盘角度: -40 , 焊枪角度: 50 , 区域: 1 , 电流: 0 A
+mainwindow.cpp 9210 发送位姿点:  2
+mytcp\mytcp.cpp 185 写入成功:
+mainwindow.cpp 9210 发送位姿点:  3
+Robot\robot.cpp 209 set_arm_install_frame: 成功设置安装姿态，角度 =  -40
+Robot\robot.cpp 244 rm_update_work_frame: 成功更新工作坐标系  计算的工作坐标系位置 - x= 0 , y= -0.247473 , z= -0.294927 World3
+mainwindow.cpp 9210 发送位姿点:  4
+mainwindow.cpp 9019 工作坐标系更新完成，角度: -40
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9210 发送位姿点:  2
+mainwindow.cpp 9210 发送位姿点:  3
+mainwindow.cpp 9210 发送位姿点:  4
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9210 发送位姿点:  2
+mainwindow.cpp 9210 发送位姿点:  3
+mainwindow.cpp 9210 发送位姿点:  4
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9210 发送位姿点:  2
+mainwindow.cpp 9210 发送位姿点:  3
+mainwindow.cpp 9210 发送位姿点:  4
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9210 发送位姿点:  2
+mainwindow.cpp 9210 发送位姿点:  3
+mainwindow.cpp 9210 发送位姿点:  4
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9210 发送位姿点:  2
+mainwindow.cpp 9210 发送位姿点:  3
+mainwindow.cpp 9210 发送位姿点:  4
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9210 发送位姿点:  2
+mainwindow.cpp 9210 发送位姿点:  3
+mainwindow.cpp 9210 发送位姿点:  4
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9210 发送位姿点:  2
+mainwindow.cpp 9210 发送位姿点:  3
+mainwindow.cpp 9210 发送位姿点:  4
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9210 发送位姿点:  2
+mainwindow.cpp 9210 发送位姿点:  3
+mainwindow.cpp 9210 发送位姿点:  4
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9210 发送位姿点:  2
+mainwindow.cpp 9210 发送位姿点:  3
+mainwindow.cpp 9210 发送位姿点:  4
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9210 发送位姿点:  2
+Robot\robot.cpp 203 收到累积角度值 =  -35 度
+mainwindow.cpp 9210 发送位姿点:  3
+mainwindow.cpp 9210 发送位姿点:  4
+Robot\robot.cpp 209 set_arm_install_frame: 成功设置安装姿态，角度 =  -35
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+Robot\robot.cpp 244 rm_update_work_frame: 成功更新工作坐标系  计算的工作坐标系位置 - x= 0 , y= -0.220827 , z= -0.315374 World3
+mainwindow.cpp 9019 工作坐标系更新完成，角度: -35
+mainwindow.cpp 9026 Arm set to stop successfully.
+mainwindow.cpp 8709 执行文件:  "d:/Qtfiles/ModbusWieldTest_exe_4/generated_round_weld_path/11.json"
+Robot\robot.cpp 203 收到累积角度值 =  -35 度
+mainwindow.cpp 9011 准备启动卡盘: 当前角度= -35 , 转动角度= 5
+mainwindow.cpp 9014 当前5°区间：起始角度= -35 , 转动角度= 5 , 目标角度= -30
+mytcp\mytcp.cpp 176 writeModbusData typeNum: 16    multiNum: 9
+mainwindow.cpp 9143 当前卡盘角度: -35 , 焊枪角度: 55 , 区域: 1 , 电流: 0 A
+mainwindow.cpp 9210 发送位姿点:  2
+mytcp\mytcp.cpp 185 写入成功:
+Robot\robot.cpp 209 set_arm_install_frame: 成功设置安装姿态，角度 =  -35
+mainwindow.cpp 9210 发送位姿点:  3
+Robot\robot.cpp 244 rm_update_work_frame: 成功更新工作坐标系  计算的工作坐标系位置 - x= 0 , y= -0.220827 , z= -0.315374 World3
+mainwindow.cpp 9019 工作坐标系更新完成，角度: -35
+mainwindow.cpp 9210 发送位姿点:  4
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9210 发送位姿点:  2
+mainwindow.cpp 9210 发送位姿点:  3
+mainwindow.cpp 9210 发送位姿点:  4
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9210 发送位姿点:  2
+mainwindow.cpp 9210 发送位姿点:  3
+mainwindow.cpp 9210 发送位姿点:  4
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9210 发送位姿点:  2
+mainwindow.cpp 9210 发送位姿点:  3
+mainwindow.cpp 9210 发送位姿点:  4
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9210 发送位姿点:  2
+mainwindow.cpp 9210 发送位姿点:  3
+mainwindow.cpp 9210 发送位姿点:  4
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9210 发送位姿点:  2
+mainwindow.cpp 9210 发送位姿点:  3
+mainwindow.cpp 9210 发送位姿点:  4
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9210 发送位姿点:  2
+mainwindow.cpp 9210 发送位姿点:  3
+mainwindow.cpp 9210 发送位姿点:  4
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9210 发送位姿点:  2
+mainwindow.cpp 9210 发送位姿点:  3
+mainwindow.cpp 9210 发送位姿点:  4
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9210 发送位姿点:  2
+mainwindow.cpp 9210 发送位姿点:  3
+mainwindow.cpp 9210 发送位姿点:  4
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9210 发送位姿点:  2
+mainwindow.cpp 9210 发送位姿点:  3
+mainwindow.cpp 9210 发送位姿点:  4
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9210 发送位姿点:  2
+Robot\robot.cpp 203 收到累积角度值 =  -30 度
+mainwindow.cpp 9210 发送位姿点:  3
+mainwindow.cpp 9210 发送位姿点:  4
+Robot\robot.cpp 209 set_arm_install_frame: 成功设置安装姿态，角度 =  -30
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+Robot\robot.cpp 244 rm_update_work_frame: 成功更新工作坐标系  计算的工作坐标系位置 - x= 0 , y= -0.1925 , z= -0.33342 World3
+mainwindow.cpp 9019 工作坐标系更新完成，角度: -30
+mainwindow.cpp 9026 Arm set to stop successfully.
+mainwindow.cpp 8709 执行文件:  "d:/Qtfiles/ModbusWieldTest_exe_4/generated_round_weld_path/12.json"
+Robot\robot.cpp 203 收到累积角度值 =  -30 度
+mainwindow.cpp 9011 准备启动卡盘: 当前角度= -30 , 转动角度= 5
+mainwindow.cpp 9014 当前5°区间：起始角度= -30 , 转动角度= 5 , 目标角度= -25
+mytcp\mytcp.cpp 176 writeModbusData typeNum: 16    multiNum: 9
+mainwindow.cpp 9143 当前卡盘角度: -30 , 焊枪角度: 60 , 区域: 1 , 电流: 0 A
+mainwindow.cpp 9210 发送位姿点:  2
+mytcp\mytcp.cpp 185 写入成功:
+mainwindow.cpp 9210 发送位姿点:  3
+Robot\robot.cpp 209 set_arm_install_frame: 成功设置安装姿态，角度 =  -30
+Robot\robot.cpp 244 rm_update_work_frame: 成功更新工作坐标系  计算的工作坐标系位置 - x= 0 , y= -0.1925 , z= -0.33342 World3
+mainwindow.cpp 9210 发送位姿点:  4
+mainwindow.cpp 9019 工作坐标系更新完成，角度: -30
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9210 发送位姿点:  2
+mainwindow.cpp 9210 发送位姿点:  3
+mainwindow.cpp 9210 发送位姿点:  4
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9210 发送位姿点:  2
+mainwindow.cpp 9210 发送位姿点:  3
+mainwindow.cpp 9210 发送位姿点:  4
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9210 发送位姿点:  2
+mainwindow.cpp 9210 发送位姿点:  3
+mainwindow.cpp 9210 发送位姿点:  4
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9210 发送位姿点:  2
+mainwindow.cpp 9210 发送位姿点:  3
+mainwindow.cpp 9210 发送位姿点:  4
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9210 发送位姿点:  2
+mainwindow.cpp 9210 发送位姿点:  3
+mainwindow.cpp 9210 发送位姿点:  4
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9210 发送位姿点:  2
+mainwindow.cpp 9210 发送位姿点:  3
+mainwindow.cpp 9210 发送位姿点:  4
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9210 发送位姿点:  2
+mainwindow.cpp 9210 发送位姿点:  3
+mainwindow.cpp 9210 发送位姿点:  4
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9210 发送位姿点:  2
+mainwindow.cpp 9210 发送位姿点:  3
+mainwindow.cpp 9210 发送位姿点:  4
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9210 发送位姿点:  2
+mainwindow.cpp 9210 发送位姿点:  3
+mainwindow.cpp 9210 发送位姿点:  4
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9210 发送位姿点:  2
+Robot\robot.cpp 203 收到累积角度值 =  -25 度
+mainwindow.cpp 9210 发送位姿点:  3
+mainwindow.cpp 9210 发送位姿点:  4
+Robot\robot.cpp 209 set_arm_install_frame: 成功设置安装姿态，角度 =  -25
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+Robot\robot.cpp 244 rm_update_work_frame: 成功更新工作坐标系  计算的工作坐标系位置 - x= 0 , y= -0.162708 , z= -0.348928 World3
+mainwindow.cpp 9019 工作坐标系更新完成，角度: -25
+mainwindow.cpp 9026 Arm set to stop successfully.
+mainwindow.cpp 8709 执行文件:  "d:/Qtfiles/ModbusWieldTest_exe_4/generated_round_weld_path/13.json"
+Robot\robot.cpp 203 收到累积角度值 =  -25 度
+mainwindow.cpp 9011 准备启动卡盘: 当前角度= -25 , 转动角度= 5
+mainwindow.cpp 9014 当前5°区间：起始角度= -25 , 转动角度= 5 , 目标角度= -20
+mytcp\mytcp.cpp 176 writeModbusData typeNum: 16    multiNum: 9
+mainwindow.cpp 9143 当前卡盘角度: -25 , 焊枪角度: 65 , 区域: 1 , 电流: 0 A
+mainwindow.cpp 9210 发送位姿点:  2
+mytcp\mytcp.cpp 185 写入成功:
+mainwindow.cpp 9210 发送位姿点:  3
+Robot\robot.cpp 209 set_arm_install_frame: 成功设置安装姿态，角度 =  -25
+mainwindow.cpp 9210 发送位姿点:  4
+Robot\robot.cpp 244 rm_update_work_frame: 成功更新工作坐标系  计算的工作坐标系位置 - x= 0 , y= -0.162708 , z= -0.348928 World3
+mainwindow.cpp 9019 工作坐标系更新完成，角度: -25
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9210 发送位姿点:  2
+mainwindow.cpp 9210 发送位姿点:  3
+mainwindow.cpp 9210 发送位姿点:  4
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9210 发送位姿点:  2
+mainwindow.cpp 9210 发送位姿点:  3
+mainwindow.cpp 9210 发送位姿点:  4
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9210 发送位姿点:  2
+mainwindow.cpp 9210 发送位姿点:  3
+mainwindow.cpp 9210 发送位姿点:  4
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9210 发送位姿点:  2
+mainwindow.cpp 9210 发送位姿点:  3
+mainwindow.cpp 9210 发送位姿点:  4
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9210 发送位姿点:  2
+mainwindow.cpp 9210 发送位姿点:  3
+mainwindow.cpp 9210 发送位姿点:  4
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9210 发送位姿点:  2
+mainwindow.cpp 9210 发送位姿点:  3
+mainwindow.cpp 9210 发送位姿点:  4
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9210 发送位姿点:  2
+mainwindow.cpp 9210 发送位姿点:  3
+mainwindow.cpp 9210 发送位姿点:  4
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9210 发送位姿点:  2
+mainwindow.cpp 9210 发送位姿点:  3
+mainwindow.cpp 9210 发送位姿点:  4
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9210 发送位姿点:  2
+mainwindow.cpp 9210 发送位姿点:  3
+mainwindow.cpp 9210 发送位姿点:  4
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9210 发送位姿点:  2
+Robot\robot.cpp 203 收到累积角度值 =  -20 度
+mainwindow.cpp 9210 发送位姿点:  3
+mainwindow.cpp 9210 发送位姿点:  4
+Robot\robot.cpp 209 set_arm_install_frame: 成功设置安装姿态，角度 =  -20
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+Robot\robot.cpp 244 rm_update_work_frame: 成功更新工作坐标系  计算的工作坐标系位置 - x= 0 , y= -0.131678 , z= -0.361782 World3
+mainwindow.cpp 9210 发送位姿点:  2
+mainwindow.cpp 9019 工作坐标系更新完成，角度: -20
+mainwindow.cpp 9026 Arm set to stop successfully.
+mainwindow.cpp 8709 执行文件:  "d:/Qtfiles/ModbusWieldTest_exe_4/generated_round_weld_path/14.json"
+Robot\robot.cpp 203 收到累积角度值 =  -20 度
+mainwindow.cpp 9011 准备启动卡盘: 当前角度= -20 , 转动角度= 5
+mainwindow.cpp 9014 当前5°区间：起始角度= -20 , 转动角度= 5 , 目标角度= -15
+mytcp\mytcp.cpp 176 writeModbusData typeNum: 16    multiNum: 9
+mainwindow.cpp 9143 当前卡盘角度: -20 , 焊枪角度: 70 , 区域: 1 , 电流: 0 A
+mainwindow.cpp 9210 发送位姿点:  2
+mytcp\mytcp.cpp 185 写入成功:
+mainwindow.cpp 9210 发送位姿点:  3
+Robot\robot.cpp 209 set_arm_install_frame: 成功设置安装姿态，角度 =  -20
+Robot\robot.cpp 244 rm_update_work_frame: 成功更新工作坐标系  计算的工作坐标系位置 - x= 0 , y= -0.131678 , z= -0.361782 World3
+mainwindow.cpp 9210 发送位姿点:  4
+mainwindow.cpp 9019 工作坐标系更新完成，角度: -20
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9210 发送位姿点:  2
+mainwindow.cpp 9210 发送位姿点:  3
+mainwindow.cpp 9210 发送位姿点:  4
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9210 发送位姿点:  2
+mainwindow.cpp 9210 发送位姿点:  3
+mainwindow.cpp 9210 发送位姿点:  4
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9210 发送位姿点:  2
+mainwindow.cpp 9210 发送位姿点:  3
+mainwindow.cpp 9210 发送位姿点:  4
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9210 发送位姿点:  2
+mainwindow.cpp 9210 发送位姿点:  3
+mainwindow.cpp 9210 发送位姿点:  4
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9210 发送位姿点:  2
+mainwindow.cpp 9210 发送位姿点:  3
+mainwindow.cpp 9210 发送位姿点:  4
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9210 发送位姿点:  2
+mainwindow.cpp 9210 发送位姿点:  3
+mainwindow.cpp 9210 发送位姿点:  4
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9210 发送位姿点:  2
+mainwindow.cpp 9210 发送位姿点:  3
+mainwindow.cpp 9210 发送位姿点:  4
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9210 发送位姿点:  2
+mainwindow.cpp 9210 发送位姿点:  3
+mainwindow.cpp 9210 发送位姿点:  4
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9210 发送位姿点:  2
+mainwindow.cpp 9210 发送位姿点:  3
+mainwindow.cpp 9210 发送位姿点:  4
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9210 发送位姿点:  2
+Robot\robot.cpp 203 收到累积角度值 =  -15 度
+mainwindow.cpp 9210 发送位姿点:  3
+mainwindow.cpp 9210 发送位姿点:  4
+Robot\robot.cpp 209 set_arm_install_frame: 成功设置安装姿态，角度 =  -15
+Robot\robot.cpp 244 rm_update_work_frame: 成功更新工作坐标系  计算的工作坐标系位置 - x= 0 , y= -0.0996453 , z= -0.371881 World3
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9019 工作坐标系更新完成，角度: -15
+mainwindow.cpp 9026 Arm set to stop successfully.
+mainwindow.cpp 8709 执行文件:  "d:/Qtfiles/ModbusWieldTest_exe_4/generated_round_weld_path/15.json"
+Robot\robot.cpp 203 收到累积角度值 =  -15 度
+mainwindow.cpp 9011 准备启动卡盘: 当前角度= -15 , 转动角度= 5
+mainwindow.cpp 9014 当前5°区间：起始角度= -15 , 转动角度= 5 , 目标角度= -10
+mytcp\mytcp.cpp 176 writeModbusData typeNum: 16    multiNum: 9
+mainwindow.cpp 9143 当前卡盘角度: -15 , 焊枪角度: 75 , 区域: 1 , 电流: 0 A
+mainwindow.cpp 9210 发送位姿点:  2
+mytcp\mytcp.cpp 185 写入成功:
+mainwindow.cpp 9210 发送位姿点:  3
+Robot\robot.cpp 209 set_arm_install_frame: 成功设置安装姿态，角度 =  -15
+Robot\robot.cpp 244 rm_update_work_frame: 成功更新工作坐标系  计算的工作坐标系位置 - x= 0 , y= -0.0996453 , z= -0.371881 World3
+mainwindow.cpp 9210 发送位姿点:  4
+mainwindow.cpp 9019 工作坐标系更新完成，角度: -15
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9210 发送位姿点:  2
+mainwindow.cpp 9210 发送位姿点:  3
+mainwindow.cpp 9210 发送位姿点:  4
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9210 发送位姿点:  2
+mainwindow.cpp 9210 发送位姿点:  3
+mainwindow.cpp 9210 发送位姿点:  4
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9210 发送位姿点:  2
+mainwindow.cpp 9210 发送位姿点:  3
+mainwindow.cpp 9210 发送位姿点:  4
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9210 发送位姿点:  2
+mainwindow.cpp 9210 发送位姿点:  3
+mainwindow.cpp 9210 发送位姿点:  4
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9210 发送位姿点:  2
+mainwindow.cpp 9210 发送位姿点:  3
+mainwindow.cpp 9210 发送位姿点:  4
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9210 发送位姿点:  2
+mainwindow.cpp 9210 发送位姿点:  3
+mainwindow.cpp 9210 发送位姿点:  4
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9210 发送位姿点:  2
+mainwindow.cpp 9210 发送位姿点:  3
+mainwindow.cpp 9210 发送位姿点:  4
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9210 发送位姿点:  2
+mainwindow.cpp 9210 发送位姿点:  3
+mainwindow.cpp 9210 发送位姿点:  4
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9210 发送位姿点:  2
+mainwindow.cpp 9210 发送位姿点:  3
+mainwindow.cpp 9210 发送位姿点:  4
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9210 发送位姿点:  2
+mainwindow.cpp 9210 发送位姿点:  3
+Robot\robot.cpp 203 收到累积角度值 =  -10 度
+mainwindow.cpp 9210 发送位姿点:  4
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+Robot\robot.cpp 209 set_arm_install_frame: 成功设置安装姿态，角度 =  -10
+mainwindow.cpp 9210 发送位姿点:  2
+Robot\robot.cpp 244 rm_update_work_frame: 成功更新工作坐标系  计算的工作坐标系位置 - x= 0 , y= -0.0668545 , z= -0.379151 World3
+mainwindow.cpp 9210 发送位姿点:  3
+mainwindow.cpp 9019 工作坐标系更新完成，角度: -10
+mainwindow.cpp 9026 Arm set to stop successfully.
+mainwindow.cpp 8709 执行文件:  "d:/Qtfiles/ModbusWieldTest_exe_4/generated_round_weld_path/16.json"
+Robot\robot.cpp 203 收到累积角度值 =  -10 度
+mainwindow.cpp 9011 准备启动卡盘: 当前角度= -10 , 转动角度= 5
+mainwindow.cpp 9014 当前5°区间：起始角度= -10 , 转动角度= 5 , 目标角度= -5
+mytcp\mytcp.cpp 176 writeModbusData typeNum: 16    multiNum: 9
+mainwindow.cpp 9143 当前卡盘角度: -10 , 焊枪角度: 80 , 区域: 1 , 电流: 0 A
+mainwindow.cpp 9210 发送位姿点:  2
+mytcp\mytcp.cpp 185 写入成功:
+mainwindow.cpp 9210 发送位姿点:  3
+Robot\robot.cpp 209 set_arm_install_frame: 成功设置安装姿态，角度 =  -10
+mainwindow.cpp 9210 发送位姿点:  4
+Robot\robot.cpp 244 rm_update_work_frame: 成功更新工作坐标系  计算的工作坐标系位置 - x= 0 , y= -0.0668545 , z= -0.379151 World3
+mainwindow.cpp 9019 工作坐标系更新完成，角度: -10
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9210 发送位姿点:  2
+mainwindow.cpp 9210 发送位姿点:  3
+mainwindow.cpp 9210 发送位姿点:  4
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9210 发送位姿点:  2
+mainwindow.cpp 9210 发送位姿点:  3
+mainwindow.cpp 9210 发送位姿点:  4
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9210 发送位姿点:  2
+mainwindow.cpp 9210 发送位姿点:  3
+mainwindow.cpp 9210 发送位姿点:  4
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9210 发送位姿点:  2
+mainwindow.cpp 9210 发送位姿点:  3
+mainwindow.cpp 9210 发送位姿点:  4
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9210 发送位姿点:  2
+mainwindow.cpp 9210 发送位姿点:  3
+mainwindow.cpp 9210 发送位姿点:  4
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9210 发送位姿点:  2
+mainwindow.cpp 9210 发送位姿点:  3
+mainwindow.cpp 9210 发送位姿点:  4
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9210 发送位姿点:  2
+mainwindow.cpp 9210 发送位姿点:  3
+mainwindow.cpp 9210 发送位姿点:  4
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9210 发送位姿点:  2
+mainwindow.cpp 9210 发送位姿点:  3
+mainwindow.cpp 9210 发送位姿点:  4
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9210 发送位姿点:  2
+mainwindow.cpp 9210 发送位姿点:  3
+mainwindow.cpp 9210 发送位姿点:  4
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9210 发送位姿点:  2
+Robot\robot.cpp 203 收到累积角度值 =  -5 度
+mainwindow.cpp 9210 发送位姿点:  3
+mainwindow.cpp 9210 发送位姿点:  4
+Robot\robot.cpp 209 set_arm_install_frame: 成功设置安装姿态，角度 =  -5
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+Robot\robot.cpp 244 rm_update_work_frame: 成功更新工作坐标系  计算的工作坐标系位置 - x= 0 , y= -0.033555 , z= -0.383535 World3
+mainwindow.cpp 9210 发送位姿点:  2
+mainwindow.cpp 9019 工作坐标系更新完成，角度: -5
+mainwindow.cpp 9026 Arm set to stop successfully.
+mainwindow.cpp 8709 执行文件:  "d:/Qtfiles/ModbusWieldTest_exe_4/generated_round_weld_path/17.json"
+Robot\robot.cpp 203 收到累积角度值 =  -5 度
+mainwindow.cpp 9011 准备启动卡盘: 当前角度= -5 , 转动角度= 5
+mainwindow.cpp 9014 当前5°区间：起始角度= -5 , 转动角度= 5 , 目标角度= 0
+mytcp\mytcp.cpp 176 writeModbusData typeNum: 16    multiNum: 9
+mainwindow.cpp 9143 当前卡盘角度: -5 , 焊枪角度: 85 , 区域: 1 , 电流: 0 A
+mainwindow.cpp 9210 发送位姿点:  2
+mytcp\mytcp.cpp 185 写入成功:
+mainwindow.cpp 9210 发送位姿点:  3
+Robot\robot.cpp 209 set_arm_install_frame: 成功设置安装姿态，角度 =  -5
+Robot\robot.cpp 244 rm_update_work_frame: 成功更新工作坐标系  计算的工作坐标系位置 - x= 0 , y= -0.033555 , z= -0.383535 World3
+mainwindow.cpp 9210 发送位姿点:  4
+mainwindow.cpp 9019 工作坐标系更新完成，角度: -5
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9210 发送位姿点:  2
+mainwindow.cpp 9210 发送位姿点:  3
+mainwindow.cpp 9210 发送位姿点:  4
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9210 发送位姿点:  2
+mainwindow.cpp 9210 发送位姿点:  3
+mainwindow.cpp 9210 发送位姿点:  4
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9210 发送位姿点:  2
+mainwindow.cpp 9210 发送位姿点:  3
+mainwindow.cpp 9210 发送位姿点:  4
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9210 发送位姿点:  2
+mainwindow.cpp 9210 发送位姿点:  3
+mainwindow.cpp 9210 发送位姿点:  4
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9210 发送位姿点:  2
+mainwindow.cpp 9210 发送位姿点:  3
+mainwindow.cpp 9210 发送位姿点:  4
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9210 发送位姿点:  2
+mainwindow.cpp 9210 发送位姿点:  3
+mainwindow.cpp 9210 发送位姿点:  4
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9210 发送位姿点:  2
+mainwindow.cpp 9210 发送位姿点:  3
+mainwindow.cpp 9210 发送位姿点:  4
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9210 发送位姿点:  2
+mainwindow.cpp 9210 发送位姿点:  3
+mainwindow.cpp 9210 发送位姿点:  4
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9210 发送位姿点:  2
+mainwindow.cpp 9210 发送位姿点:  3
+mainwindow.cpp 9210 发送位姿点:  4
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9210 发送位姿点:  2
+Robot\robot.cpp 203 收到累积角度值 =  0 度
+mainwindow.cpp 9210 发送位姿点:  3
+Robot\robot.cpp 209 set_arm_install_frame: 成功设置安装姿态，角度 =  0
+mainwindow.cpp 9210 发送位姿点:  4
+Robot\robot.cpp 244 rm_update_work_frame: 成功更新工作坐标系  计算的工作坐标系位置 - x= 0 , y= 0 , z= -0.385 World3
+mainwindow.cpp 9175 当前文件所有位姿数据已发送完毕，开始重新执行第一个位点
+mainwindow.cpp 9210 发送位姿点:  1
+mainwindow.cpp 9019 工作坐标系更新完成，角度: 0
+mainwindow.cpp 9026 Arm set to stop successfully.
+mainwindow.cpp 8755 已达到目标角度，停止跟踪。累计角度: 90 , 目标角度: 90
+mainwindow.cpp 8766 所有JSON文件执行完毕
+mytcp\mytcp.cpp 176 writeModbusData typeNum: 16    multiNum: 9
+Robot\robot.cpp 203 收到累积角度值 =  0 度
+mytcp\mytcp.cpp 185 写入成功:
+Robot\robot.cpp 209 set_arm_install_frame: 成功设置安装姿态，角度 =  0
+Robot\robot.cpp 244 rm_update_work_frame: 成功更新工作坐标系  计算的工作坐标系位置 - x= 0 , y= 0 , z= -0.385 World3
