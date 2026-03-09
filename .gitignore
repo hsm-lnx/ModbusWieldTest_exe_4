@@ -1,0 +1,59 @@
+# ===================== Qt 编译产物 =====================
+# 构建文件夹（Qt Creator默认生成的build-开头文件夹）
+build-*
+cmake-build-*
+# 编译生成的可执行文件
+*.exe
+*.exe.manifest
+# 动态链接库
+*.dll
+# 静态库
+*.lib
+*.a
+# 目标文件/中间编译文件
+*.o
+*.obj
+# 预编译头
+*.pch
+# Qt MOC/RCC/UIC生成的文件
+moc_*.cpp
+ui_*.h
+qrc_*.cpp
+# Qt资源文件编译产物
+*.rcc
+# 调试文件
+*.pdb
+*.dSYM/
+
+# ===================== Qt Creator 配置文件 =====================
+# 用户配置（包含个人IDE设置，无需提交）
+*.user
+*.pro.user
+*.pro.user.*
+*.qbs.user
+*.qbs.user.*
+*.qmlproject.user
+*.qmlproject.user.*
+# Qt Creator 缓存/临时文件
+.qmake.stash
+.qmake.cache
+cmake_install.cmake
+CMakeCache.txt
+CMakeFiles/
+Makefile
+
+# ===================== 系统/通用临时文件 =====================
+# Windows 临时文件
+*.tmp
+*.bak
+*.swp
+Thumbs.db
+Desktop.ini
+# macOS 隐藏文件
+.DS_Store
+.AppleDouble
+.LSOverride
+# Linux 临时文件
+*~
+.#*
+*.swp
