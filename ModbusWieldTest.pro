@@ -28,7 +28,15 @@ INCLUDEPATH += $$PWD/OpenCV-MinGW-4.5.5-x64/include
 
 SOURCES += \
     main.cpp \
-    mainwindow.cpp
+    mainwindow.cpp \
+    mainwindow_chuck.cpp \
+    mainwindow_database.cpp \
+    mainwindow_image.cpp \
+    mainwindow_modbus.cpp \
+    mainwindow_path.cpp \
+    mainwindow_robot.cpp \
+    mainwindow_ui.cpp \
+    mainwindow_welding.cpp
 
 
 HEADERS += \

@@ -11,14 +11,25 @@ Robot::Robot(QObject *parent)
     sendTimer = new QTimer(this);
     connect(sendTimer, &QTimer::timeout, this, &Robot::getPose);
 
-    // 初始化线程模式为单线程
+    // 心跳相关初始化
+    heartbeatTimer = new QTimer(this);
+    reconnectTimer = new QTimer(this);
+    heartbeatInterval = 3000;      // 3秒心跳间隔
+    heartbeatTimeoutMs = 10000;      // 10秒心跳超时
+    maxReconnectAttempts = 5;      // 最大重连5次
+    reconnectInterval = 2000;      // 初始重连间隔2秒
+    isHeartbeatActive = false;
+
+    connect(heartbeatTimer, &QTimer::timeout, this, &Robot::sendHeartbeat);
+    connect(reconnectTimer, &QTimer::timeout, this, &Robot::attemptReconnect);
+
+    // 初始化线程模式为三线程
     rm_init(RM_TRIPLE_MODE_E);
     rm_set_log_call_back(NULL, 3);
 
     // 获取API版本
     char *version = rm_api_version();
     LOGDEBUG<<"api version: "<<version;
-
 
 }
 
@@ -35,6 +46,9 @@ Robot::~Robot()
 /**机械臂连接与断开设置**/
 void Robot::connectToRobot(QString IP, quint16 PORT)
 {
+    armIP = IP;
+    armPORT = PORT;
+
     if (connectFlag) {
         qDebug() << "机械臂已经连接";
         return;
@@ -48,6 +62,7 @@ void Robot::connectToRobot(QString IP, quint16 PORT)
         {
             rm_delete_robot_arm(handle);
             LOGDEBUG<<"arm connect err...";
+            emit heartbeatStatusChanged(false);
             return;
         }
         else{
@@ -66,6 +81,7 @@ void Robot::connectToRobot(QString IP, quint16 PORT)
         if(ret != 0)
         {
             LOGDEBUG<<QString("[rm_get_arm_software_info] result : %1").arg(ret);
+            emit heartbeatStatusChanged(false);
             return;
         }
         else
@@ -115,8 +131,10 @@ void Robot::connectToRobot(QString IP, quint16 PORT)
             emit connectsuccess();
             connectFlag = true;
             LOGDEBUG<<"rm_set_realtime_pushed";
+            startHeartbeat(); // 启动心跳
         }else{
             LOGDEBUG<<QString("rm_set_realtime_push failed : %1").arg(re);
+            emit heartbeatStatusChanged(false);
             return;
         }
 
@@ -432,3 +450,117 @@ bool Robot::poseCheck(){
     return getIf&&xIf&&yIf&&zIf;
 }
 
+// ==================== 心跳检测相关函数 ====================
+// 开始心跳
+void Robot::startHeartbeat()
+{
+    if (!isHeartbeatActive) {
+        isHeartbeatActive = true;
+        reconnectAttempts = 0;
+        heartbeatTimer->start(heartbeatInterval);
+        LOGDEBUG << "机械臂心跳检测已启动";
+    }
+}
+
+// 停止心跳
+void Robot::stopHeartbeat()
+{
+    if (isHeartbeatActive) {
+        isHeartbeatActive = false;
+        heartbeatTimer->stop();
+        reconnectTimer->stop();
+        LOGDEBUG << "机械臂心跳检测已停止";
+    }
+}
+
+// 发送心跳
+void Robot::sendHeartbeat()
+{
+    if (connectFlag) {
+        // 使用rm_get_current_arm_state作为心跳检测
+        rm_current_arm_state_t current_state;
+        int ret = rm_get_current_arm_state(handle, &current_state);
+        if (ret == 0) {
+            lastHeartbeatTime = QTime::currentTime().toString("hh:mm:ss");
+            emit heartbeatStatusChanged(true);
+            emit connectionQualityChanged(100); // 连接质量100%
+            reconnectAttempts = 0; // 重置重连尝试次数
+        } else {
+            LOGDEBUG << "心跳检测失败，错误码：" << ret;
+            emit heartbeatStatusChanged(false);
+            emit connectionQualityChanged(0); // 连接质量0%
+            checkHeartbeat();
+        }
+    } else {
+        emit heartbeatStatusChanged(false);
+        checkHeartbeat();
+    }
+}
+
+// 检查心跳
+void Robot::checkHeartbeat()
+{
+    if (connectFlag && !isHeartbeatActive) {
+        startHeartbeat();
+    } else if (!connectFlag && reconnectAttempts < maxReconnectAttempts) {
+        // 指数退避重连
+        int currentInterval = reconnectInterval * (1 << reconnectAttempts);
+        if (currentInterval > 30000) { // 最大重连间隔30秒
+            currentInterval = 30000;
+        }
+        reconnectTimer->start(currentInterval);
+        emit reconnectAttempt(reconnectAttempts + 1, maxReconnectAttempts);
+    } else if (reconnectAttempts >= maxReconnectAttempts) {
+        emit reconnectFailed();
+        reconnectTimer->stop();
+    }
+}
+
+// 尝试重连
+void Robot::attemptReconnect()
+{
+    reconnectAttempts++;
+    LOGDEBUG << "尝试重连机械臂，第" << reconnectAttempts << "次";
+    
+    // 断开旧连接
+    if (handle) {
+        rm_delete_robot_arm(handle);
+        handle = NULL;
+    }
+    
+    // 重新连接
+    connectToRobot(armIP, armPORT);
+    
+    if (connectFlag) {
+        emit reconnectSuccess();
+        reconnectTimer->stop();
+        reconnectAttempts = 0;
+    } else if (reconnectAttempts >= maxReconnectAttempts) {
+        emit reconnectFailed();
+        reconnectTimer->stop();
+    }
+}
+
+// 检查连接状态
+bool Robot::isConnected()
+{
+    if (!connectFlag) {
+        return false;
+    }
+    
+    // 检查心跳是否超时
+    if (!lastHeartbeatTime.isEmpty()) {
+        QTime lastTime = QTime::fromString(lastHeartbeatTime, "hh:mm:ss");
+        QTime currentTime = QTime::currentTime();
+        int elapsed = lastTime.secsTo(currentTime);
+        if (elapsed < 0) {
+            elapsed += 86400; // 处理跨天情况
+        }
+        if (elapsed * 1000 > heartbeatTimeoutMs) {
+            emit heartbeatTimeout();
+            return false;
+        }
+    }
+    
+    return true;
+}

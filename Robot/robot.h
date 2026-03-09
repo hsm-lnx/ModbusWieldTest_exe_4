@@ -6,6 +6,7 @@
 #include <QTcpSocket>
 #include <QThread>
 #include <QTimer>
+#include <QTime>
 #include <QRandomGenerator>
 #include <cmath>
 #include <QSemaphore>
@@ -50,16 +51,22 @@ public:
     bool Strans(rm_pose_t, rm_pose_t, rm_pose_t);
     bool Rtrans(rm_pose_t, rm_pose_t, int);
     rm_robot_handle *handle = NULL;
-    rm_force_position_move_t rfp ;
+    rm_force_position_move_t rfp;
+    // ==================== 心跳检测相关函数 ====================
+    void startHeartbeat();         // 开始心跳
+    void stopHeartbeat();          // 停止心跳
+    bool isConnected();            // 检查连接状态
 
 public slots:
     bool set_arm_install_frame(float&);
-
     void sendBotDataToArm(const rm_pose_t& c); // 接收主线程的 botData 送到机械臂
     bool poseCheck();
     void sendTimeron();
     void sendTimeroff();
-
+    // ==================== 心跳检测相关函数 ====================
+    void sendHeartbeat();          // 发送心跳
+    void checkHeartbeat();         // 检查心跳
+    void attemptReconnect();       // 尝试重连
 
 signals:
     void seamDataReady(const QByteArray& data); //发送当前机械臂位姿到主线程待激光求解
@@ -67,6 +74,13 @@ signals:
     void poseChecked();
     // 安装位姿设置完成
     void armInstallFrameSet(float accumulated_angle);
+    // ==================== 心跳检测相关函数 ====================
+    void heartbeatStatusChanged(bool status);  // 心跳状态变化
+    void connectionQualityChanged(int quality); // 连接质量变化
+    void reconnectAttempt(int attempt, int maxAttempts); // 重连尝试
+    void reconnectSuccess();       // 重连成功
+    void reconnectFailed();        // 重连失败
+    void heartbeatTimeout();       // 心跳超时
 
 private slots:
     void getPose();
@@ -86,6 +100,20 @@ private:
     int loop; // 圆弧运动圈数
 
     int workframe = 0;
+
+    // ==================== 心跳检测相关函数 ====================
+    QTimer *heartbeatTimer;       // 心跳定时器
+    QTimer *reconnectTimer;        // 重连定时器
+    int heartbeatInterval;         // 心跳间隔（毫秒）
+    int heartbeatTimeoutMs;          // 心跳超时（毫秒）
+    int reconnectAttempts;         // 重连尝试次数
+    int maxReconnectAttempts;      // 最大重连尝试次数
+    int reconnectInterval;         // 重连间隔（毫秒）
+    bool isHeartbeatActive;        // 心跳是否激活
+    QString lastHeartbeatTime;     // 最后心跳时间
+    QString armIP;                 // 机械臂IP地址
+    quint16 armPORT;               // 机械臂端口
+
 
 };
 

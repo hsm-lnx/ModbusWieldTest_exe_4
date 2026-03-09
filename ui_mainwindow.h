@@ -333,7 +333,7 @@ public:
     QVBoxLayout *verticalLayout_28;
     QPushButton *pb_getcurrentpos;
     QPushButton *pb_reCall;
-    QPushButton *pb_saveCurrentPose;
+    QPushButton *pb_delCurrentPose;
     QPushButton *pb_touchuan;
     QGroupBox *groupBox_5;
     QVBoxLayout *verticalLayout_33;
@@ -428,8 +428,8 @@ public:
     QHBoxLayout *horizontalLayout_54;
     QScrollArea *scrollArea;
     QWidget *scrollAreaWidgetContents;
-    QHBoxLayout *horizontalLayout_44;
-    QVBoxLayout *verticalLayout_25;
+    QHBoxLayout *horizontalLayout_122;
+    QVBoxLayout *verticalLayout_46;
     QVBoxLayout *verticalLayout_6;
     QHBoxLayout *horizontalLayout_3;
     QLabel *label;
@@ -443,13 +443,15 @@ public:
     QHBoxLayout *horizontalLayout_43;
     QLabel *label_42;
     QLabel *lb_laserstate;
-    QHBoxLayout *horizontalLayout_4;
+    QHBoxLayout *horizontalLayout_44;
     QVBoxLayout *verticalLayout_4;
     QLabel *label_3;
     QPushButton *pb_clear;
+    QVBoxLayout *verticalLayout_25;
     QPlainTextEdit *te_show;
     QVBoxLayout *verticalLayout_24;
     QGroupBox *groupBox;
+    QHBoxLayout *horizontalLayout_123;
     QVBoxLayout *verticalLayout_3;
     QHBoxLayout *horizontalLayout_2;
     QLabel *label_4;
@@ -460,6 +462,11 @@ public:
     QHBoxLayout *horizontalLayout_28;
     QPushButton *pb_connect;
     QPushButton *pb_unconnect;
+    QHBoxLayout *horizontalLayout_4;
+    QLabel *lb_avgLatency;
+    QLabel *lb_totalRequests;
+    QLabel *lb_successRate;
+    QLabel *lb_quality;
     QGroupBox *groupBox_2;
     QVBoxLayout *verticalLayout_9;
     QHBoxLayout *horizontalLayout_12;
@@ -518,7 +525,7 @@ public:
     QPushButton *pb_bkstart;
     QPushButton *pb_bkstop;
     QGroupBox *groupBox_8;
-    QVBoxLayout *verticalLayout_23;
+    QVBoxLayout *verticalLayout_22;
     QHBoxLayout *horizontalLayout_41;
     QLabel *label_34;
     QLineEdit *le_armIP;
@@ -530,6 +537,9 @@ public:
     QHBoxLayout *horizontalLayout_39;
     QPushButton *pb_co_armlaser;
     QPushButton *pb_dis_armlaser;
+    QHBoxLayout *horizontalLayout_124;
+    QLabel *lb_armQuality;
+    QLabel *lb_armHeartbeat;
     QWidget *tab_3;
     QVBoxLayout *verticalLayout_8;
     QScrollArea *scrollArea_2;
@@ -621,16 +631,7 @@ public:
     QPushButton *pb_select;
     QWidget *tab_7;
     QLabel *label_48;
-    QPushButton *pb_RShow;
     QWidget *layoutWidget;
-    QVBoxLayout *verticalLayout_22;
-    QLabel *label_49;
-    QLineEdit *v_Rwave;
-    QPushButton *pushButton;
-    QPushButton *pb_back;
-    QPushButton *pb_cycle50;
-    QPushButton *pb_changeWeld;
-    QWidget *layoutWidget1;
     QVBoxLayout *EH;
     QVBoxLayout *EHData;
     QHBoxLayout *horizontalLayout_117;
@@ -681,7 +682,7 @@ public:
         scrollArea_3->setAlignment(Qt::AlignCenter);
         scrollAreaWidgetContents_3 = new QWidget();
         scrollAreaWidgetContents_3->setObjectName(QString::fromUtf8("scrollAreaWidgetContents_3"));
-        scrollAreaWidgetContents_3->setGeometry(QRect(0, 0, 1331, 758));
+        scrollAreaWidgetContents_3->setGeometry(QRect(0, 0, 1337, 758));
         verticalLayout_38 = new QVBoxLayout(scrollAreaWidgetContents_3);
         verticalLayout_38->setObjectName(QString::fromUtf8("verticalLayout_38"));
         horizontalLayout_77 = new QHBoxLayout();
@@ -2266,10 +2267,10 @@ public:
 
         verticalLayout_28->addWidget(pb_reCall);
 
-        pb_saveCurrentPose = new QPushButton(scrollAreaWidgetContents_4);
-        pb_saveCurrentPose->setObjectName(QString::fromUtf8("pb_saveCurrentPose"));
+        pb_delCurrentPose = new QPushButton(scrollAreaWidgetContents_4);
+        pb_delCurrentPose->setObjectName(QString::fromUtf8("pb_delCurrentPose"));
 
-        verticalLayout_28->addWidget(pb_saveCurrentPose);
+        verticalLayout_28->addWidget(pb_delCurrentPose);
 
         pb_touchuan = new QPushButton(scrollAreaWidgetContents_4);
         pb_touchuan->setObjectName(QString::fromUtf8("pb_touchuan"));
@@ -2774,10 +2775,10 @@ public:
         scrollAreaWidgetContents = new QWidget();
         scrollAreaWidgetContents->setObjectName(QString::fromUtf8("scrollAreaWidgetContents"));
         scrollAreaWidgetContents->setGeometry(QRect(0, 0, 1325, 772));
-        horizontalLayout_44 = new QHBoxLayout(scrollAreaWidgetContents);
-        horizontalLayout_44->setObjectName(QString::fromUtf8("horizontalLayout_44"));
-        verticalLayout_25 = new QVBoxLayout();
-        verticalLayout_25->setObjectName(QString::fromUtf8("verticalLayout_25"));
+        horizontalLayout_122 = new QHBoxLayout(scrollAreaWidgetContents);
+        horizontalLayout_122->setObjectName(QString::fromUtf8("horizontalLayout_122"));
+        verticalLayout_46 = new QVBoxLayout();
+        verticalLayout_46->setObjectName(QString::fromUtf8("verticalLayout_46"));
         verticalLayout_6 = new QVBoxLayout();
         verticalLayout_6->setObjectName(QString::fromUtf8("verticalLayout_6"));
         horizontalLayout_3 = new QHBoxLayout();
@@ -2868,10 +2869,10 @@ public:
         verticalLayout_6->addLayout(horizontalLayout_43);
 
 
-        verticalLayout_25->addLayout(verticalLayout_6);
+        verticalLayout_46->addLayout(verticalLayout_6);
 
-        horizontalLayout_4 = new QHBoxLayout();
-        horizontalLayout_4->setObjectName(QString::fromUtf8("horizontalLayout_4"));
+        horizontalLayout_44 = new QHBoxLayout();
+        horizontalLayout_44->setObjectName(QString::fromUtf8("horizontalLayout_44"));
         verticalLayout_4 = new QVBoxLayout();
         verticalLayout_4->setObjectName(QString::fromUtf8("verticalLayout_4"));
         label_3 = new QLabel(scrollAreaWidgetContents);
@@ -2888,25 +2889,32 @@ public:
         verticalLayout_4->addWidget(pb_clear);
 
 
-        horizontalLayout_4->addLayout(verticalLayout_4);
+        horizontalLayout_44->addLayout(verticalLayout_4);
 
+        verticalLayout_25 = new QVBoxLayout();
+        verticalLayout_25->setObjectName(QString::fromUtf8("verticalLayout_25"));
         te_show = new QPlainTextEdit(scrollAreaWidgetContents);
         te_show->setObjectName(QString::fromUtf8("te_show"));
         te_show->setMinimumSize(QSize(200, 330));
 
-        horizontalLayout_4->addWidget(te_show);
-
-
-        verticalLayout_25->addLayout(horizontalLayout_4);
+        verticalLayout_25->addWidget(te_show);
 
 
         horizontalLayout_44->addLayout(verticalLayout_25);
+
+
+        verticalLayout_46->addLayout(horizontalLayout_44);
+
+
+        horizontalLayout_122->addLayout(verticalLayout_46);
 
         verticalLayout_24 = new QVBoxLayout();
         verticalLayout_24->setObjectName(QString::fromUtf8("verticalLayout_24"));
         groupBox = new QGroupBox(scrollAreaWidgetContents);
         groupBox->setObjectName(QString::fromUtf8("groupBox"));
-        verticalLayout_3 = new QVBoxLayout(groupBox);
+        horizontalLayout_123 = new QHBoxLayout(groupBox);
+        horizontalLayout_123->setObjectName(QString::fromUtf8("horizontalLayout_123"));
+        verticalLayout_3 = new QVBoxLayout();
         verticalLayout_3->setObjectName(QString::fromUtf8("verticalLayout_3"));
         horizontalLayout_2 = new QHBoxLayout();
         horizontalLayout_2->setObjectName(QString::fromUtf8("horizontalLayout_2"));
@@ -2964,6 +2972,39 @@ public:
 
         verticalLayout_3->addLayout(horizontalLayout_28);
 
+        horizontalLayout_4 = new QHBoxLayout();
+        horizontalLayout_4->setSpacing(0);
+        horizontalLayout_4->setObjectName(QString::fromUtf8("horizontalLayout_4"));
+        lb_avgLatency = new QLabel(groupBox);
+        lb_avgLatency->setObjectName(QString::fromUtf8("lb_avgLatency"));
+        lb_avgLatency->setAlignment(Qt::AlignCenter);
+
+        horizontalLayout_4->addWidget(lb_avgLatency);
+
+        lb_totalRequests = new QLabel(groupBox);
+        lb_totalRequests->setObjectName(QString::fromUtf8("lb_totalRequests"));
+        lb_totalRequests->setAlignment(Qt::AlignCenter);
+
+        horizontalLayout_4->addWidget(lb_totalRequests);
+
+        lb_successRate = new QLabel(groupBox);
+        lb_successRate->setObjectName(QString::fromUtf8("lb_successRate"));
+        lb_successRate->setAlignment(Qt::AlignCenter);
+
+        horizontalLayout_4->addWidget(lb_successRate);
+
+        lb_quality = new QLabel(groupBox);
+        lb_quality->setObjectName(QString::fromUtf8("lb_quality"));
+        lb_quality->setAlignment(Qt::AlignCenter);
+
+        horizontalLayout_4->addWidget(lb_quality);
+
+
+        verticalLayout_3->addLayout(horizontalLayout_4);
+
+
+        horizontalLayout_123->addLayout(verticalLayout_3);
+
 
         verticalLayout_24->addWidget(groupBox);
 
@@ -2995,6 +3036,7 @@ public:
 
         horizontalLayout_11 = new QHBoxLayout();
         horizontalLayout_11->setObjectName(QString::fromUtf8("horizontalLayout_11"));
+        horizontalLayout_11->setSizeConstraint(QLayout::SetDefaultConstraint);
         label_10 = new QLabel(groupBox_2);
         label_10->setObjectName(QString::fromUtf8("label_10"));
         label_10->setFont(font9);
@@ -3126,7 +3168,7 @@ public:
         verticalLayout_24->addWidget(groupBox_4);
 
 
-        horizontalLayout_44->addLayout(verticalLayout_24);
+        horizontalLayout_122->addLayout(verticalLayout_24);
 
         verticalLayout_2 = new QVBoxLayout();
         verticalLayout_2->setObjectName(QString::fromUtf8("verticalLayout_2"));
@@ -3273,8 +3315,8 @@ public:
 
         groupBox_8 = new QGroupBox(scrollAreaWidgetContents);
         groupBox_8->setObjectName(QString::fromUtf8("groupBox_8"));
-        verticalLayout_23 = new QVBoxLayout(groupBox_8);
-        verticalLayout_23->setObjectName(QString::fromUtf8("verticalLayout_23"));
+        verticalLayout_22 = new QVBoxLayout(groupBox_8);
+        verticalLayout_22->setObjectName(QString::fromUtf8("verticalLayout_22"));
         horizontalLayout_41 = new QHBoxLayout();
         horizontalLayout_41->setObjectName(QString::fromUtf8("horizontalLayout_41"));
         label_34 = new QLabel(groupBox_8);
@@ -3298,7 +3340,7 @@ public:
         horizontalLayout_41->addWidget(sb_armport);
 
 
-        verticalLayout_23->addLayout(horizontalLayout_41);
+        verticalLayout_22->addLayout(horizontalLayout_41);
 
         horizontalLayout_40 = new QHBoxLayout();
         horizontalLayout_40->setObjectName(QString::fromUtf8("horizontalLayout_40"));
@@ -3323,7 +3365,7 @@ public:
         horizontalLayout_40->addWidget(sb_laserport);
 
 
-        verticalLayout_23->addLayout(horizontalLayout_40);
+        verticalLayout_22->addLayout(horizontalLayout_40);
 
         horizontalLayout_39 = new QHBoxLayout();
         horizontalLayout_39->setObjectName(QString::fromUtf8("horizontalLayout_39"));
@@ -3340,13 +3382,30 @@ public:
         horizontalLayout_39->addWidget(pb_dis_armlaser);
 
 
-        verticalLayout_23->addLayout(horizontalLayout_39);
+        verticalLayout_22->addLayout(horizontalLayout_39);
+
+        horizontalLayout_124 = new QHBoxLayout();
+        horizontalLayout_124->setObjectName(QString::fromUtf8("horizontalLayout_124"));
+        lb_armQuality = new QLabel(groupBox_8);
+        lb_armQuality->setObjectName(QString::fromUtf8("lb_armQuality"));
+        lb_armQuality->setAlignment(Qt::AlignCenter);
+
+        horizontalLayout_124->addWidget(lb_armQuality);
+
+        lb_armHeartbeat = new QLabel(groupBox_8);
+        lb_armHeartbeat->setObjectName(QString::fromUtf8("lb_armHeartbeat"));
+        lb_armHeartbeat->setAlignment(Qt::AlignCenter);
+
+        horizontalLayout_124->addWidget(lb_armHeartbeat);
+
+
+        verticalLayout_22->addLayout(horizontalLayout_124);
 
 
         verticalLayout_2->addWidget(groupBox_8);
 
 
-        horizontalLayout_44->addLayout(verticalLayout_2);
+        horizontalLayout_122->addLayout(verticalLayout_2);
 
         scrollArea->setWidget(scrollAreaWidgetContents);
 
@@ -3796,72 +3855,22 @@ public:
         label_48->setObjectName(QString::fromUtf8("label_48"));
         label_48->setGeometry(QRect(290, 90, 791, 281));
         label_48->setPixmap(QPixmap(QString::fromUtf8("pictures/ababdb5f1e4d4b0eb01ecceaa2c7c729.png")));
-        pb_RShow = new QPushButton(tab_7);
-        pb_RShow->setObjectName(QString::fromUtf8("pb_RShow"));
-        pb_RShow->setEnabled(false);
-        pb_RShow->setGeometry(QRect(810, 510, 131, 51));
-        pb_RShow->setFont(font8);
         layoutWidget = new QWidget(tab_7);
         layoutWidget->setObjectName(QString::fromUtf8("layoutWidget"));
-        layoutWidget->setGeometry(QRect(430, 510, 151, 139));
-        verticalLayout_22 = new QVBoxLayout(layoutWidget);
-        verticalLayout_22->setObjectName(QString::fromUtf8("verticalLayout_22"));
-        verticalLayout_22->setContentsMargins(0, 0, 0, 0);
-        label_49 = new QLabel(layoutWidget);
-        label_49->setObjectName(QString::fromUtf8("label_49"));
-        label_49->setEnabled(false);
-        label_49->setFont(font6);
-        label_49->setAlignment(Qt::AlignCenter);
-
-        verticalLayout_22->addWidget(label_49);
-
-        v_Rwave = new QLineEdit(layoutWidget);
-        v_Rwave->setObjectName(QString::fromUtf8("v_Rwave"));
-        v_Rwave->setEnabled(false);
-        v_Rwave->setMinimumSize(QSize(0, 40));
-
-        verticalLayout_22->addWidget(v_Rwave);
-
-        pushButton = new QPushButton(layoutWidget);
-        pushButton->setObjectName(QString::fromUtf8("pushButton"));
-        pushButton->setEnabled(false);
-        pushButton->setMinimumSize(QSize(0, 60));
-        pushButton->setFont(font8);
-
-        verticalLayout_22->addWidget(pushButton);
-
-        pb_back = new QPushButton(tab_7);
-        pb_back->setObjectName(QString::fromUtf8("pb_back"));
-        pb_back->setEnabled(false);
-        pb_back->setGeometry(QRect(430, 430, 151, 61));
-        QFont font11;
-        font11.setPointSize(14);
-        font11.setBold(true);
-        pb_back->setFont(font11);
-        pb_cycle50 = new QPushButton(tab_7);
-        pb_cycle50->setObjectName(QString::fromUtf8("pb_cycle50"));
-        pb_cycle50->setEnabled(false);
-        pb_cycle50->setGeometry(QRect(810, 420, 131, 61));
-        pb_cycle50->setFont(font8);
-        pb_changeWeld = new QPushButton(tab_7);
-        pb_changeWeld->setObjectName(QString::fromUtf8("pb_changeWeld"));
-        pb_changeWeld->setGeometry(QRect(450, 380, 80, 24));
-        layoutWidget1 = new QWidget(tab_7);
-        layoutWidget1->setObjectName(QString::fromUtf8("layoutWidget1"));
-        layoutWidget1->setGeometry(QRect(610, 400, 171, 216));
-        EH = new QVBoxLayout(layoutWidget1);
+        layoutWidget->setGeometry(QRect(610, 400, 171, 216));
+        EH = new QVBoxLayout(layoutWidget);
         EH->setObjectName(QString::fromUtf8("EH"));
         EH->setContentsMargins(0, 0, 0, 0);
         EHData = new QVBoxLayout();
         EHData->setObjectName(QString::fromUtf8("EHData"));
         horizontalLayout_117 = new QHBoxLayout();
         horizontalLayout_117->setObjectName(QString::fromUtf8("horizontalLayout_117"));
-        lb_EHRX = new QLabel(layoutWidget1);
+        lb_EHRX = new QLabel(layoutWidget);
         lb_EHRX->setObjectName(QString::fromUtf8("lb_EHRX"));
 
         horizontalLayout_117->addWidget(lb_EHRX);
 
-        le_EHRX = new QLineEdit(layoutWidget1);
+        le_EHRX = new QLineEdit(layoutWidget);
         le_EHRX->setObjectName(QString::fromUtf8("le_EHRX"));
 
         horizontalLayout_117->addWidget(le_EHRX);
@@ -3871,12 +3880,12 @@ public:
 
         horizontalLayout_118 = new QHBoxLayout();
         horizontalLayout_118->setObjectName(QString::fromUtf8("horizontalLayout_118"));
-        lb_EHRY = new QLabel(layoutWidget1);
+        lb_EHRY = new QLabel(layoutWidget);
         lb_EHRY->setObjectName(QString::fromUtf8("lb_EHRY"));
 
         horizontalLayout_118->addWidget(lb_EHRY);
 
-        le_EHRY = new QLineEdit(layoutWidget1);
+        le_EHRY = new QLineEdit(layoutWidget);
         le_EHRY->setObjectName(QString::fromUtf8("le_EHRY"));
 
         horizontalLayout_118->addWidget(le_EHRY);
@@ -3886,12 +3895,12 @@ public:
 
         horizontalLayout_116 = new QHBoxLayout();
         horizontalLayout_116->setObjectName(QString::fromUtf8("horizontalLayout_116"));
-        lb_EHRZ = new QLabel(layoutWidget1);
+        lb_EHRZ = new QLabel(layoutWidget);
         lb_EHRZ->setObjectName(QString::fromUtf8("lb_EHRZ"));
 
         horizontalLayout_116->addWidget(lb_EHRZ);
 
-        le_EHRZ = new QLineEdit(layoutWidget1);
+        le_EHRZ = new QLineEdit(layoutWidget);
         le_EHRZ->setObjectName(QString::fromUtf8("le_EHRZ"));
 
         horizontalLayout_116->addWidget(le_EHRZ);
@@ -3901,12 +3910,12 @@ public:
 
         horizontalLayout_119 = new QHBoxLayout();
         horizontalLayout_119->setObjectName(QString::fromUtf8("horizontalLayout_119"));
-        lb_EHX = new QLabel(layoutWidget1);
+        lb_EHX = new QLabel(layoutWidget);
         lb_EHX->setObjectName(QString::fromUtf8("lb_EHX"));
 
         horizontalLayout_119->addWidget(lb_EHX);
 
-        le_EHX = new QLineEdit(layoutWidget1);
+        le_EHX = new QLineEdit(layoutWidget);
         le_EHX->setObjectName(QString::fromUtf8("le_EHX"));
 
         horizontalLayout_119->addWidget(le_EHX);
@@ -3916,12 +3925,12 @@ public:
 
         horizontalLayout_120 = new QHBoxLayout();
         horizontalLayout_120->setObjectName(QString::fromUtf8("horizontalLayout_120"));
-        lb_EHY = new QLabel(layoutWidget1);
+        lb_EHY = new QLabel(layoutWidget);
         lb_EHY->setObjectName(QString::fromUtf8("lb_EHY"));
 
         horizontalLayout_120->addWidget(lb_EHY);
 
-        le_EHY = new QLineEdit(layoutWidget1);
+        le_EHY = new QLineEdit(layoutWidget);
         le_EHY->setObjectName(QString::fromUtf8("le_EHY"));
 
         horizontalLayout_120->addWidget(le_EHY);
@@ -3931,12 +3940,12 @@ public:
 
         horizontalLayout_121 = new QHBoxLayout();
         horizontalLayout_121->setObjectName(QString::fromUtf8("horizontalLayout_121"));
-        lb_EHZ = new QLabel(layoutWidget1);
+        lb_EHZ = new QLabel(layoutWidget);
         lb_EHZ->setObjectName(QString::fromUtf8("lb_EHZ"));
 
         horizontalLayout_121->addWidget(lb_EHZ);
 
-        le_EHZ = new QLineEdit(layoutWidget1);
+        le_EHZ = new QLineEdit(layoutWidget);
         le_EHZ->setObjectName(QString::fromUtf8("le_EHZ"));
 
         horizontalLayout_121->addWidget(le_EHZ);
@@ -3949,12 +3958,12 @@ public:
 
         EH_Op = new QHBoxLayout();
         EH_Op->setObjectName(QString::fromUtf8("EH_Op"));
-        pb_EHInput = new QPushButton(layoutWidget1);
+        pb_EHInput = new QPushButton(layoutWidget);
         pb_EHInput->setObjectName(QString::fromUtf8("pb_EHInput"));
 
         EH_Op->addWidget(pb_EHInput);
 
-        pb_EHRead = new QPushButton(layoutWidget1);
+        pb_EHRead = new QPushButton(layoutWidget);
         pb_EHRead->setObjectName(QString::fromUtf8("pb_EHRead"));
 
         EH_Op->addWidget(pb_EHRead);
@@ -3977,7 +3986,7 @@ public:
 
         retranslateUi(MainWindow);
 
-        tabWidget->setCurrentIndex(1);
+        tabWidget->setCurrentIndex(2);
 
 
         QMetaObject::connectSlotsByName(MainWindow);
@@ -4141,7 +4150,7 @@ public:
         pb_getwave->setText(QCoreApplication::translate("MainWindow", "\347\224\237\346\210\220\346\221\206\345\212\250", nullptr));
         pb_getcurrentpos->setText(QCoreApplication::translate("MainWindow", "\350\216\267\345\217\226\345\275\223\345\211\215\344\275\215\345\247\277", nullptr));
         pb_reCall->setText(QCoreApplication::translate("MainWindow", "\345\244\215\347\216\260\344\277\235\345\255\230\344\275\215\345\247\277", nullptr));
-        pb_saveCurrentPose->setText(QCoreApplication::translate("MainWindow", "\345\210\240\351\231\244\344\275\215\345\247\277\350\267\257\345\276\204", nullptr));
+        pb_delCurrentPose->setText(QCoreApplication::translate("MainWindow", "\345\210\240\351\231\244\344\275\215\345\247\277\350\267\257\345\276\204", nullptr));
         pb_touchuan->setText(QCoreApplication::translate("MainWindow", "\345\212\233\344\275\215\351\200\217\344\274\240\350\277\220\350\241\214", nullptr));
         groupBox_5->setTitle(QCoreApplication::translate("MainWindow", "\344\275\215\345\247\277\344\277\241\346\201\257(mm/rad)", nullptr));
         label_53->setText(QCoreApplication::translate("MainWindow", "X", nullptr));
@@ -4177,7 +4186,7 @@ public:
         pb_runRound->setText(QCoreApplication::translate("MainWindow", "\347\216\257\347\274\235\346\211\247\350\241\214", nullptr));
         pb_roundV->setText(QCoreApplication::translate("MainWindow", "\345\257\271\346\216\245\347\216\257\347\274\235", nullptr));
         cb_setWeld->setText(QCoreApplication::translate("MainWindow", "\347\204\212\346\234\272\345\220\257\345\212\250", nullptr));
-        tabWidget->setTabText(tabWidget->indexOf(tab_4), QCoreApplication::translate("MainWindow", "\346\234\272\345\231\250\344\272\272\347\233\221\346\216\247", nullptr));
+        tabWidget->setTabText(tabWidget->indexOf(tab_4), QCoreApplication::translate("MainWindow", "\346\234\272\345\231\250\344\272\272\346\216\247\345\210\266", nullptr));
         label->setText(QCoreApplication::translate("MainWindow", "\347\204\212\346\234\272", nullptr));
         lb_state->setText(QCoreApplication::translate("MainWindow", "\351\200\232\350\256\257\347\212\266\346\200\201", nullptr));
         label_28->setText(QCoreApplication::translate("MainWindow", "\346\212\261\345\215\241", nullptr));
@@ -4195,6 +4204,10 @@ public:
         le_PORT->setText(QCoreApplication::translate("MainWindow", "502", nullptr));
         pb_connect->setText(QCoreApplication::translate("MainWindow", "\350\277\236\346\216\245", nullptr));
         pb_unconnect->setText(QCoreApplication::translate("MainWindow", "\346\226\255\345\274\200", nullptr));
+        lb_avgLatency->setText(QCoreApplication::translate("MainWindow", "\345\271\263\345\235\207\345\273\266\350\277\237", nullptr));
+        lb_totalRequests->setText(QCoreApplication::translate("MainWindow", "\346\200\273\350\257\267\346\261\202", nullptr));
+        lb_successRate->setText(QCoreApplication::translate("MainWindow", "\346\210\220\345\212\237\347\216\207", nullptr));
+        lb_quality->setText(QCoreApplication::translate("MainWindow", "\351\200\232\344\277\241\350\264\250\351\207\217", nullptr));
         groupBox_2->setTitle(QCoreApplication::translate("MainWindow", "Coils/DiscreteInputs", nullptr));
         label_9->setText(QCoreApplication::translate("MainWindow", "\345\234\260\345\235\200", nullptr));
         pb_readCoil->setText(QCoreApplication::translate("MainWindow", "\350\257\273\345\217\226", nullptr));
@@ -4232,6 +4245,8 @@ public:
         le_laserIP->setText(QCoreApplication::translate("MainWindow", "192.168.0.90", nullptr));
         pb_co_armlaser->setText(QCoreApplication::translate("MainWindow", "\350\277\236\346\216\245", nullptr));
         pb_dis_armlaser->setText(QCoreApplication::translate("MainWindow", "\346\226\255\345\274\200", nullptr));
+        lb_armQuality->setText(QCoreApplication::translate("MainWindow", "\346\234\272\346\242\260\350\207\202\351\200\232\344\277\241\350\264\250\351\207\217", nullptr));
+        lb_armHeartbeat->setText(QCoreApplication::translate("MainWindow", "\346\234\272\346\242\260\350\207\202\345\277\203\350\267\263\347\212\266\346\200\201", nullptr));
         tabWidget->setTabText(tabWidget->indexOf(tab_2), QCoreApplication::translate("MainWindow", "\351\200\232\350\256\257\350\256\276\347\275\256", nullptr));
         cb_id->setText(QCoreApplication::translate("MainWindow", "\345\272\217\345\217\267", nullptr));
         cb_inputA->setText(QCoreApplication::translate("MainWindow", "\347\224\265\346\265\201/A", nullptr));
@@ -4289,13 +4304,6 @@ public:
         pb_select->setText(QCoreApplication::translate("MainWindow", "\346\237\245\350\257\242", nullptr));
         tabWidget->setTabText(tabWidget->indexOf(tab_3), QCoreApplication::translate("MainWindow", "\346\225\260\346\215\256\347\256\241\347\220\206", nullptr));
         label_48->setText(QString());
-        pb_RShow->setText(QCoreApplication::translate("MainWindow", "\347\216\257\347\274\235\346\211\253\346\217\217", nullptr));
-        label_49->setText(QCoreApplication::translate("MainWindow", "\346\221\206\345\212\250\351\200\237\345\272\246", nullptr));
-        v_Rwave->setText(QCoreApplication::translate("MainWindow", "20", nullptr));
-        pushButton->setText(QCoreApplication::translate("MainWindow", "\347\216\257\347\274\235\346\221\206\345\212\250", nullptr));
-        pb_back->setText(QCoreApplication::translate("MainWindow", "\345\233\236\351\233\266\344\275\215", nullptr));
-        pb_cycle50->setText(QCoreApplication::translate("MainWindow", "\345\276\252\347\216\257\345\261\225\347\244\272", nullptr));
-        pb_changeWeld->setText(QCoreApplication::translate("MainWindow", "\345\210\206\346\256\265\350\257\225\347\204\212", nullptr));
         lb_EHRX->setText(QCoreApplication::translate("MainWindow", "RX", nullptr));
         lb_EHRY->setText(QCoreApplication::translate("MainWindow", "RY", nullptr));
         lb_EHRZ->setText(QCoreApplication::translate("MainWindow", "RZ", nullptr));

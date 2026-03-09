@@ -7,6 +7,14 @@ debug/zfollow.o
 debug/discwidget.o
 debug/main.o
 debug/mainwindow.o
+debug/mainwindow_chuck.o
+debug/mainwindow_database.o
+debug/mainwindow_image.o
+debug/mainwindow_modbus.o
+debug/mainwindow_path.o
+debug/mainwindow_robot.o
+debug/mainwindow_ui.o
+debug/mainwindow_welding.o
 debug/qrc_logo.o
 debug/moc_mytcp.o
 debug/moc_transmodule.o

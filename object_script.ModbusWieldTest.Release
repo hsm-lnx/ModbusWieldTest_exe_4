@@ -7,6 +7,14 @@ release/zfollow.o
 release/discwidget.o
 release/main.o
 release/mainwindow.o
+release/mainwindow_chuck.o
+release/mainwindow_database.o
+release/mainwindow_image.o
+release/mainwindow_modbus.o
+release/mainwindow_path.o
+release/mainwindow_robot.o
+release/mainwindow_ui.o
+release/mainwindow_welding.o
 release/qrc_logo.o
 release/moc_mytcp.o
 release/moc_transmodule.o
