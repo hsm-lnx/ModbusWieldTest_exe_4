@@ -151,7 +151,7 @@ bool MainWindow::eventFilter(QObject *obj, QEvent *event)
                 m_isDragging = true;  //通过这个bool值决定鼠标是否在按下拖动状态
 
                 // 获取当前显示的图像
-                m_currentPixmap = *ui->Imglabel->pixmap();
+                m_currentPixmap = ui->Imglabel->pixmap();
                 if (!m_currentPixmap.isNull()) {
                     updateZoomWidget();
                     m_zoomWidget->show();
