@@ -33,7 +33,7 @@
        </size>
       </property>
       <property name="currentIndex">
-       <number>2</number>
+       <number>0</number>
       </property>
       <widget class="QWidget" name="tab">
        <attribute name="title">
@@ -53,8 +53,8 @@
             <rect>
              <x>0</x>
              <y>0</y>
-             <width>1337</width>
-             <height>758</height>
+             <width>1339</width>
+             <height>750</height>
             </rect>
            </property>
            <layout class="QVBoxLayout" name="verticalLayout_38">
@@ -851,6 +851,20 @@
                   </property>
                  </spacer>
                 </item>
+                <item>
+                 <widget class="QLabel" name="label_49">
+                  <property name="text">
+                   <string>其他设置</string>
+                  </property>
+                 </widget>
+                </item>
+                <item>
+                 <widget class="QCheckBox" name="cb_cap">
+                  <property name="text">
+                   <string>盖板</string>
+                  </property>
+                 </widget>
+                </item>
                </layout>
               </item>
               <item>
@@ -1514,8 +1528,8 @@
             <rect>
              <x>0</x>
              <y>0</y>
-             <width>1325</width>
-             <height>772</height>
+             <width>1389</width>
+             <height>776</height>
             </rect>
            </property>
            <layout class="QHBoxLayout" name="horizontalLayout_172">
@@ -3458,7 +3472,7 @@
              <x>0</x>
              <y>0</y>
              <width>1325</width>
-             <height>772</height>
+             <height>764</height>
             </rect>
            </property>
            <layout class="QHBoxLayout" name="horizontalLayout_122">
@@ -4498,7 +4512,7 @@
              <x>0</x>
              <y>0</y>
              <width>1325</width>
-             <height>772</height>
+             <height>764</height>
             </rect>
            </property>
            <layout class="QVBoxLayout" name="verticalLayout_20">
@@ -5064,7 +5078,7 @@
           <x>610</x>
           <y>400</y>
           <width>171</width>
-          <height>216</height>
+          <height>234</height>
          </rect>
         </property>
         <layout class="QVBoxLayout" name="EH">
@@ -5187,7 +5201,7 @@
      <x>0</x>
      <y>0</y>
      <width>1367</width>
-     <height>21</height>
+     <height>27</height>
     </rect>
    </property>
   </widget>

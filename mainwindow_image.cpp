@@ -120,6 +120,9 @@ vector<cv::Point> MainWindow::frosac_preprocess(Mat original, QString originalFi
     binaryImg(cv::Rect(0, 0, 90, 80)).setTo(0);
     //binaryImg(cv::Rect(405, 0, 295, 340)).setTo(0);
     binaryImg(cv::Rect(405, 0, 400, 360)).setTo(0);
+    if(ui->cb_cap->isChecked()){
+        binaryImg(cv::Rect(0, 720, 1280, 300)).setTo(0);
+    }
 
     // 形态学闭运算修复断裂
     Mat kernel = cv::getStructuringElement(cv::MORPH_ELLIPSE, cv::Size(5,5));
@@ -133,7 +136,7 @@ vector<cv::Point> MainWindow::frosac_preprocess(Mat original, QString originalFi
     // QString sourceFilePath = __FILE__;
     // QFileInfo fileInfo(sourceFilePath);
     // QString sourceFileDir = fileInfo.absolutePath();
-    QString outputDir = sourceFileDir + QString("\\preprocess_img\\%1").arg(originalFileName);
+    QString outputDir = sourceFileDir + QString("/preprocess_img\\%1").arg(originalFileName);
     QDir dir;
     if (!dir.mkpath(outputDir)) {
         qDebug() << "Failed to create directory:" << outputDir;
@@ -510,7 +513,7 @@ void MainWindow::drawLines(const cv::Mat& image, const std::vector<Line>& lines,
     std::string fileName = originalPath.filename().string();
 
     // 目标文件夹路径
-    fs::path targetDir("D:\\Qtfiles\\ModbusWieldTest_exe_4\\img2");
+    fs::path targetDir((sourceFileDir+"/img2").toStdString());
 
     // 创建目标文件夹（如果不存在）
     if (!fs::exists(targetDir)) {
@@ -760,14 +763,14 @@ void MainWindow::on_pb_FROSAC_clicked()
 {
     m_img2InitialOrder.clear();
     // 定义图片目录路径
-    fs::path imageDir = "D:\\Qtfiles\\ModbusWieldTest_exe_4\\img";
+    fs::path imageDir = (sourceFileDir+"/img").toStdString();
     if (!fs::exists(imageDir) || !fs::is_directory(imageDir)) {
         cerr << "指定的图片目录不存在!" << endl;
         return;
     }
 
     // 清空保存目录下的所有图片
-    QDir dir("D:\\Qtfiles\\ModbusWieldTest_exe_4\\img2");
+    QDir dir(sourceFileDir+"/img2");
     if (dir.exists()) {
         QStringList files = dir.entryList(QDir::Files);
         foreach(QString file, files) {
@@ -776,7 +779,7 @@ void MainWindow::on_pb_FROSAC_clicked()
         LOGDEBUG << "Cleared all images in img2 directory";
     }
 
-    QDir preprocessDir("D:/QTfiles/ModbusWieldTest_exe_4/preprocess_img");
+    QDir preprocessDir(sourceFileDir+"/preprocess_img");
     if (preprocessDir.exists()) {
         // 获取所有子目录（排除.和..）
         QStringList subDirs = preprocessDir.entryList(QDir::Dirs | QDir::NoDotAndDotDot);
@@ -830,7 +833,41 @@ void MainWindow::on_pb_FROSAC_clicked()
 
             //以下V口焊缝与搭接分类，对于V口，包含四条、三条直线两种情况
             //对于搭接，可能需对3个点进行另外处理，包含两条直线、三条直线两种情况
-            if(lines.size()==4){
+            if(ui->cb_cap->isChecked())
+            {
+                int n = static_cast<int>(lines.size());
+
+                if(n >= 2 && ui->cb_Ll->isChecked())
+                {
+                    // 左搭接
+                    const auto& base = D_vec[n - 1];
+                    const auto& adj  = D_vec[n - 2];
+                    int adj_len = static_cast<int>(adj.size());
+
+                    // rb：抛弃前4个噪声点，取 index=4
+                    int rb_idx = std::min(4, static_cast<int>(base.size()) - 1);
+                    rb = static_cast<cv::Point2f>(base[rb_idx]);
+                    lb = static_cast<cv::Point2f>(adj.back());
+                    lt = static_cast<cv::Point2f>(adj.front());
+                    int rt_idx = std::min(rb_idx + adj_len,
+                                          static_cast<int>(base.size()) - 1);
+                    rt = static_cast<cv::Point2f>(base[rt_idx]);
+
+                }
+                else if(n >= 2 && ui->cb_Lr->isChecked())
+                {
+                    // 右搭接
+                    const auto& base = D_vec[0];
+                    const auto& adj  = D_vec[1];
+                    int adj_len = static_cast<int>(adj.size());
+                    lb = static_cast<cv::Point2f>(base.back());
+                    rb = static_cast<cv::Point2f>(adj.front());
+                    rt = static_cast<cv::Point2f>(adj.back());
+                    int lt_idx = std::max(0, static_cast<int>(base.size()) - 1 - adj_len);
+                    lt = static_cast<cv::Point2f>(base[lt_idx]);
+
+                }
+            }else if(lines.size()==4){
                 double a2=0.0 , a3=0.0;
                 for(const auto &point:D_vec[2]){
                     a2 += point.x;
@@ -1032,7 +1069,7 @@ void MainWindow::on_pb_FROSAC_clicked()
     if (jsonFile.open(QIODevice::WriteOnly | QIODevice::Text | QIODevice::Truncate)) {
         jsonFile.resize(0); // 显式清空文件内容
         QTextStream out(&jsonFile);
-        out << QString::fromStdString(outputJson.dump(4)) << Qt::endl;
+        out << QString::fromStdString(outputJson.dump(4)) << endl;
         jsonFile.close();
         LOGDEBUG << "轨迹文件已保存：" << m_jsonFilePath;
         LOGDEBUG << "写入 JSON 数据结构: " << outputJson["pose"].size() << " 组位姿数据";
@@ -1043,7 +1080,7 @@ void MainWindow::on_pb_FROSAC_clicked()
     // QString sourceFilePath = __FILE__;
     // QFileInfo fileInfo(sourceFilePath);
     // QString sourceFileDir = fileInfo.absolutePath();
-    QString img2FolderPath = sourceFileDir + "\\img2";
+    QString img2FolderPath = sourceFileDir + "/img2";
     QDir img2Dir(img2FolderPath);
 
     // 2. 检查文件夹是否存在
@@ -1116,8 +1153,8 @@ std::vector<double> MainWindow::solveCubicEquation(double a, double b, double c,
 //处理输出JSON
 void MainWindow::processOutputJson(vector<vector<double>> poses)
 {
-    std::string inputPath = "d:\\Qtfiles\\ModbusWieldTest_exe_4\\output.json";
-    std::string outputPath = "d:\\Qtfiles\\ModbusWieldTest_exe_4\\GetWavePoint_exe\\converted_weld_data.json";
+    std::string inputPath = (sourceFileDir+"/output.json").toStdString();
+    std::string outputPath = (sourceFileDir+"/GetWavePoint_exe\\converted_weld_data.json").toStdString();
     try {
         // 读取 input.json 文件
         std::ifstream inputFile(inputPath);
@@ -1412,14 +1449,14 @@ void MainWindow::on_pb_FROSAC_2_clicked()
 {
     m_img2InitialOrder.clear();
     // 定义图片目录路径
-    fs::path imageDir = "D:\\Qtfiles\\ModbusWieldTest_exe_4\\img";
+    fs::path imageDir = (sourceFileDir+"/img").toStdString();
     if (!fs::exists(imageDir) || !fs::is_directory(imageDir)) {
         cerr << "指定的图片目录不存在!" << endl;
         return;
     }
 
     // 清空保存目录下的所有图片
-    QDir dir("D:\\Qtfiles\\ModbusWieldTest_exe_4\\img2");
+    QDir dir(sourceFileDir+"/img2");
     if (dir.exists()) {
         QStringList files = dir.entryList(QDir::Files);
         foreach(QString file, files) {
@@ -1428,7 +1465,7 @@ void MainWindow::on_pb_FROSAC_2_clicked()
         LOGDEBUG << "Cleared all images in img2 directory";
     }
 
-    QDir preprocessDir("D:/QTfiles/ModbusWieldTest_exe_4/preprocess_img");
+    QDir preprocessDir(sourceFileDir+"/preprocess_img");
     if (preprocessDir.exists()) {
         // 获取所有子目录（排除.和..）
         QStringList subDirs = preprocessDir.entryList(QDir::Dirs | QDir::NoDotAndDotDot);
@@ -1660,7 +1697,7 @@ void MainWindow::on_pb_FROSAC_2_clicked()
     if (jsonFile.open(QIODevice::WriteOnly | QIODevice::Text | QIODevice::Truncate)) {
         jsonFile.resize(0); // 显式清空文件内容
         QTextStream out(&jsonFile);
-        out << QString::fromStdString(outputJson.dump(4)) << Qt::endl;
+        out << QString::fromStdString(outputJson.dump(4)) << endl;
         jsonFile.close();
         LOGDEBUG << "轨迹文件已保存：" <<  m_jsonFilePath;
         LOGDEBUG << "写入 JSON 数据结构: " << outputJson["pose"].size() << " 组位姿数据";
@@ -1671,7 +1708,7 @@ void MainWindow::on_pb_FROSAC_2_clicked()
     // QString sourceFilePath = __FILE__;
     // QFileInfo fileInfo(sourceFilePath);
     // QString sourceFileDir = fileInfo.absolutePath();
-    QString img2FolderPath = sourceFileDir + "\\img2";
+    QString img2FolderPath = sourceFileDir + "/img2";
     QDir img2Dir(img2FolderPath);
 
     // 2. 检查文件夹是否存在
@@ -1707,7 +1744,7 @@ void MainWindow::drawGlobalWeldCurve(const cv::Mat& image, const std::string& or
     std::string fileName = originalPath.filename().string();
 
     // 目标文件夹路径（与drawLines保持一致）
-    fs::path targetDir("D:\\Qtfiles\\ModbusWieldTest_exe_4\\img2");
+    fs::path targetDir((sourceFileDir+"/img2").toStdString());
     if (!fs::exists(targetDir)) {
         fs::create_directories(targetDir);
     }
@@ -1883,7 +1920,7 @@ void MainWindow::generateAngleChart(const std::vector<float>& angleChanges, cons
  ***/
 void MainWindow::straightImage()
 {
-    QPixmap pixmap = ui->Imglabel->pixmap();
+    QPixmap pixmap = *ui->Imglabel->pixmap();
     rm_current_arm_state_t current_state;
     int ret = rm_get_current_arm_state(robot->handle, &current_state);
 
@@ -2146,7 +2183,7 @@ void MainWindow::straightImage()
             m_outputJson["pose"].push_back(currentPoseGroup);
             LOGDEBUG << "pose 4d added";
             // 构造保存路径
-            QString filePath = QString("D:\\Qtfiles\\ModbusWieldTest_exe_4\\img\\%1.png").arg(pose);
+            QString filePath = QString(sourceFileDir+"/img\\%1.png").arg(pose);
             // 保存图像
             if (!resizedPixmap.save(filePath)){
                 LOGDEBUG << tr("Save Failed") << tr("Failed to save the image.");
@@ -2183,7 +2220,7 @@ void MainWindow::straightImage()
 void MainWindow::roundImage()
 {
     // 获取 QLabel 上的 QPixmap
-    QPixmap pixmap = ui->Imglabel->pixmap();
+    QPixmap pixmap = *ui->Imglabel->pixmap();
     rm_current_arm_state_t current_state;
     int ret = rm_get_current_arm_state(robot->handle, &current_state);
 
@@ -2256,7 +2293,41 @@ void MainWindow::roundImage()
 
         //以下V口焊缝与搭接分类，对于V口，包含四条、三条直线两种情况
         //对于搭接，可能需对3个点进行另外处理，包含两条直线、三条直线两种情况
-        if(lines.size()==3){
+        if(ui->cb_cap->isChecked())
+        {
+            int n = static_cast<int>(lines.size());
+
+            if(n >= 2 && ui->cb_Ll->isChecked())
+            {
+                // 左搭接
+                const auto& base = D_vec[n - 1];
+                const auto& adj  = D_vec[n - 2];
+                int adj_len = static_cast<int>(adj.size());
+
+                // rb：抛弃前4个噪声点，取 index=4
+                int rb_idx = std::min(4, static_cast<int>(base.size()) - 1);
+                rb = static_cast<cv::Point2f>(base[rb_idx]);
+                lb = static_cast<cv::Point2f>(adj.back());
+                lt = static_cast<cv::Point2f>(adj.front());
+                int rt_idx = std::min(rb_idx + adj_len,
+                                      static_cast<int>(base.size()) - 1);
+                rt = static_cast<cv::Point2f>(base[rt_idx]);
+
+            }
+            else if(n >= 2 && ui->cb_Lr->isChecked())
+            {
+                // 右搭接
+                const auto& base = D_vec[0];
+                const auto& adj  = D_vec[1];
+                int adj_len = static_cast<int>(adj.size());
+                lb = static_cast<cv::Point2f>(base.back());
+                rb = static_cast<cv::Point2f>(adj.front());
+                rt = static_cast<cv::Point2f>(adj.back());
+                int lt_idx = std::max(0, static_cast<int>(base.size()) - 1 - adj_len);
+                lt = static_cast<cv::Point2f>(base[lt_idx]);
+
+            }
+        }else if(lines.size()==3){
 
             std::sort(D_vec[0].begin(),D_vec[0].end(),compareX);
             std::sort(D_vec[1].begin(),D_vec[1].end(),compareX);
@@ -2480,7 +2551,7 @@ void MainWindow::roundImage()
             LOGDEBUG << "pose 4d added";
             emit imageRecognitionSucceeded();
             // 构造保存路径
-            QString filePath = QString("D:\\Qtfiles\\ModbusWieldTest_exe_4\\img\\%1.png").arg(pose);
+            QString filePath = QString(sourceFileDir+"/img\\%1.png").arg(pose);
             // 保存图像
             if (!resizedPixmap.save(filePath)){
                 LOGDEBUG << tr("Save Failed") << tr("Failed to save the image.");
@@ -2518,7 +2589,7 @@ void MainWindow::on_pb_loadpix_clicked()
     // QString sourceFilePath = __FILE__;
     // QFileInfo fileInfo(sourceFilePath);
     // QString sourceFileDir = fileInfo.absolutePath();
-    QString selectpath = sourceFileDir + "\\img2";
+    QString selectpath = sourceFileDir + "/img2";
 
     // 打开文件选择对话框，只显示图片文件
     QString filePath = QFileDialog::getOpenFileName(
@@ -2564,7 +2635,7 @@ void MainWindow::on_pb_deletpix_clicked()
     // QString sourceFilePath = __FILE__;
     // QFileInfo fileInfo(sourceFilePath);
     // QString sourceFileDir = fileInfo.absolutePath();
-    QString jsonFilePath = sourceFileDir + "\\GetWavePoint_exe\\converted_weld_data.json";
+    QString jsonFilePath = sourceFileDir + "/GetWavePoint_exe\\converted_weld_data.json";
     QFile jsonFile(jsonFilePath);
 
     // 9. 打开JSON文件
@@ -2649,7 +2720,7 @@ void MainWindow::updateImgList()
     // QString sourceFilePath = __FILE__;
     // QFileInfo fileInfo(sourceFilePath);
     // QString sourceFileDir = fileInfo.absolutePath();
-    QString img2FolderPath = sourceFileDir + "\\img2";
+    QString img2FolderPath = sourceFileDir + "/img2";
     QDir img2Dir(img2FolderPath);
 
     // 2. 检查文件夹是否存在
@@ -2762,8 +2833,8 @@ void MainWindow::on_pb_erase_clicked()
     // QString sourceFilePath = __FILE__;
     // QFileInfo srcFileInfo(sourceFilePath);
     // QString sourceFileDir = srcFileInfo.absolutePath();
-    QString originalImagePath = sourceFileDir + "\\img\\" + fileName;
-    QString targetImagePath = sourceFileDir + "\\img2\\" + fileName;
+    QString originalImagePath = sourceFileDir + "/img\\" + fileName;
+    QString targetImagePath = sourceFileDir + "/img2\\" + fileName;
 
     // 检查原图是否存在
     if (!QFile::exists(originalImagePath)) {
@@ -2830,7 +2901,7 @@ void MainWindow::updateCurrentImage()
 void MainWindow::on_pb_savelastImg_clicked()
 {
     // 获取当前显示的图片
-    QPixmap pixmap = ui->Imglabel->pixmap();
+    QPixmap pixmap = *ui->Imglabel->pixmap();
     if (pixmap.isNull()) {
         ui->te_show->appendPlainText(QTime::currentTime().toString("hh:mm:ss") + " 错误：没有可保存的图片");
         return;
@@ -2860,7 +2931,7 @@ void MainWindow::on_pb_savelastImg_clicked()
                           .arg(Rx, 0, 'f', 7).arg(Ry, 0, 'f', 7).arg(Rz, 0, 'f', 7);
 
     // 保存到img文件夹
-    QString imgFolderPath = "D:\\Qtfiles\\ModbusWieldTest_exe_4\\img";
+    QString imgFolderPath = sourceFileDir+"/img";
     QDir imgDir(imgFolderPath);
     if (!imgDir.exists()) {
         imgDir.mkpath(".");
@@ -2873,7 +2944,7 @@ void MainWindow::on_pb_savelastImg_clicked()
     }
 
     // 保存到img2文件夹
-    QString img2FolderPath = sourceFileDir + "\\img2";
+    QString img2FolderPath = sourceFileDir + "/img2";
     QDir img2Dir(img2FolderPath);
     if (!img2Dir.exists()) {
         img2Dir.mkpath(".");
@@ -2898,7 +2969,7 @@ void MainWindow::on_pb_savelastImg_clicked()
     }
 
     // 在JSON文件末尾补充全0帧
-    QString jsonFilePath = "D:/QTfiles/ModbusWieldTest_exe_4/GetWavePoint_exe/converted_weld_data.json";
+    QString jsonFilePath = sourceFileDir+"/GetWavePoint_exe/converted_weld_data.json";
     QFile jsonFile(jsonFilePath);
     if (jsonFile.open(QIODevice::ReadWrite | QIODevice::Text)) {
         QTextStream stream(&jsonFile);
@@ -2990,7 +3061,7 @@ void MainWindow::updateCovertedPointInJSON()
     // QString sourceFilePath = __FILE__;
     // QFileInfo fileInfo(sourceFilePath);
     // QString sourceFileDir = fileInfo.absolutePath();
-    QString jsonFilePath = sourceFileDir + "\\GetWavePoint_exe\\converted_weld_data.json";
+    QString jsonFilePath = sourceFileDir + "/GetWavePoint_exe\\converted_weld_data.json";
     QFile jsonFile(jsonFilePath);
 
     // 打开并解析JSON文件
@@ -3048,7 +3119,7 @@ void MainWindow::updateCovertedPointInJSON()
     jsonFile.close();
     LOGDEBUG << "开始绘制标记，targetLabel=" << targetLabel;
 
-    const QPixmap currentPixmap = ui->Imglabel->pixmap();
+    const QPixmap currentPixmap = *ui->Imglabel->pixmap();
     if (currentPixmap.isNull()) {
         // 处理没有图片的情况
         LOGDEBUG << "no picture!";
